@@ -1,0 +1,884 @@
+2025-03-15T11:47:02.245 [Autodesk Desktop Service: 25860, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-03-15T11:47:02.246 [Autodesk Desktop Service: 25860, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-03-15T11:47:02.246 [Autodesk Desktop Service: 25860, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-03-15T11:47:02.246 [Autodesk Desktop Service: 25860, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-03-15T11:47:02.246 [Autodesk Desktop Service: 25860, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-03-15T11:47:02.246 [Autodesk Desktop Service: 25860, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-03-15T11:47:02.246 [Autodesk Desktop Service: 25860, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-03-15T11:47:02.246 [Autodesk Desktop Service: 25860, single] [AutodeskDesktopService INFO] ==================================================================
+2025-03-15T11:47:02.336 [Autodesk Desktop Service: 25860, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-15T11:47:02.658 [Autodesk Desktop Service: 25860, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-03-15T11:47:02.658 [Autodesk Desktop Service: 25860, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-03-15T11:47:02.659 [Autodesk Desktop Service: 25860, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-03-15T11:47:02.754 [Autodesk Desktop Service: 25860, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-03-15T11:47:02.756 [Autodesk Desktop Service: 25860, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ]  data.mdb file not found in the directory. Creating one 
+2025-03-15T11:47:02.756 [Autodesk Desktop Service: 25860, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::CreateDBFile ] Creating DB File 
+2025-03-15T11:47:02.769 [Autodesk Desktop Service: 25860, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-03-15T11:47:02.769 [Autodesk Desktop Service: 25860, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-03-15T11:47:02.769 [Autodesk Desktop Service: 25860, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  7209 
+2025-03-15T11:47:02.769 [Autodesk Desktop Service: 25860, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-03-15T11:47:02.995 [Autodesk Desktop Service: 25860, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-15T11:47:03.027 [Autodesk Desktop Service: 25860, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-03-15T11:47:03.028 [Autodesk Desktop Service: 25860, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-03-15T11:47:03.028 [Autodesk Desktop Service: 25860, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-03-16T11:17:12.834 [Autodesk Desktop Service: 1068, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-03-16T11:17:12.835 [Autodesk Desktop Service: 1068, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-03-16T11:17:12.835 [Autodesk Desktop Service: 1068, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-03-16T11:17:12.835 [Autodesk Desktop Service: 1068, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-03-16T11:17:12.835 [Autodesk Desktop Service: 1068, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-03-16T11:17:12.835 [Autodesk Desktop Service: 1068, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-03-16T11:17:12.835 [Autodesk Desktop Service: 1068, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-03-16T11:17:12.835 [Autodesk Desktop Service: 1068, single] [AutodeskDesktopService INFO] ==================================================================
+2025-03-16T11:17:12.992 [Autodesk Desktop Service: 1068, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-16T11:17:13.383 [Autodesk Desktop Service: 1068, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-03-16T11:17:13.383 [Autodesk Desktop Service: 1068, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-03-16T11:17:13.384 [Autodesk Desktop Service: 1068, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-03-16T11:17:13.476 [Autodesk Desktop Service: 1068, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-03-16T11:17:13.495 [Autodesk Desktop Service: 1068, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-03-16T11:17:13.495 [Autodesk Desktop Service: 1068, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-03-16T11:17:13.496 [Autodesk Desktop Service: 1068, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  1368 
+2025-03-16T11:17:13.496 [Autodesk Desktop Service: 1068, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-03-16T11:17:13.714 [Autodesk Desktop Service: 1068, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-16T11:17:13.740 [Autodesk Desktop Service: 1068, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-03-16T11:17:13.740 [Autodesk Desktop Service: 1068, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-03-16T11:17:13.740 [Autodesk Desktop Service: 1068, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-03-18T00:38:11.006 [Autodesk Desktop Service: 18308, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-03-18T00:38:11.105 [Autodesk Desktop Service: 18308, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-03-18T00:38:11.105 [Autodesk Desktop Service: 18308, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-03-18T00:38:11.105 [Autodesk Desktop Service: 18308, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-03-18T00:38:11.105 [Autodesk Desktop Service: 18308, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-03-18T00:38:11.105 [Autodesk Desktop Service: 18308, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-03-18T00:38:11.105 [Autodesk Desktop Service: 18308, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-03-18T00:38:11.106 [Autodesk Desktop Service: 18308, single] [AutodeskDesktopService INFO] ==================================================================
+2025-03-18T00:38:11.387 [Autodesk Desktop Service: 18308, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-18T00:38:11.893 [Autodesk Desktop Service: 18308, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-03-18T00:38:11.893 [Autodesk Desktop Service: 18308, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-03-18T00:38:11.894 [Autodesk Desktop Service: 18308, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-03-18T00:38:12.011 [Autodesk Desktop Service: 18308, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-03-18T00:38:12.034 [Autodesk Desktop Service: 18308, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-03-18T00:38:12.034 [Autodesk Desktop Service: 18308, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-03-18T00:38:12.034 [Autodesk Desktop Service: 18308, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  1703 
+2025-03-18T00:38:12.035 [Autodesk Desktop Service: 18308, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-03-18T00:38:12.210 [Autodesk Desktop Service: 18308, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-18T00:38:12.239 [Autodesk Desktop Service: 18308, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-03-18T00:38:12.239 [Autodesk Desktop Service: 18308, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-03-18T00:38:12.239 [Autodesk Desktop Service: 18308, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-03-20T09:17:00.800 [Autodesk Desktop Service: 18936, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-03-20T09:17:00.801 [Autodesk Desktop Service: 18936, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-03-20T09:17:00.801 [Autodesk Desktop Service: 18936, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-03-20T09:17:00.801 [Autodesk Desktop Service: 18936, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-03-20T09:17:00.801 [Autodesk Desktop Service: 18936, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-03-20T09:17:00.801 [Autodesk Desktop Service: 18936, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-03-20T09:17:00.801 [Autodesk Desktop Service: 18936, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-03-20T09:17:00.801 [Autodesk Desktop Service: 18936, single] [AutodeskDesktopService INFO] ==================================================================
+2025-03-20T09:17:00.894 [Autodesk Desktop Service: 18936, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-20T09:17:01.137 [Autodesk Desktop Service: 18936, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-03-20T09:17:01.137 [Autodesk Desktop Service: 18936, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-03-20T09:17:01.137 [Autodesk Desktop Service: 18936, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-03-20T09:17:01.139 [Autodesk Desktop Service: 18936, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-03-20T09:17:01.141 [Autodesk Desktop Service: 18936, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-03-20T09:17:01.141 [Autodesk Desktop Service: 18936, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-03-20T09:17:01.141 [Autodesk Desktop Service: 18936, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  2289 
+2025-03-20T09:17:01.141 [Autodesk Desktop Service: 18936, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-03-20T09:17:01.241 [Autodesk Desktop Service: 18936, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-20T09:17:01.265 [Autodesk Desktop Service: 18936, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-03-20T09:17:01.265 [Autodesk Desktop Service: 18936, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-03-20T09:17:01.265 [Autodesk Desktop Service: 18936, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-03-22T13:30:17.403 [Autodesk Desktop Service: 18312, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-03-22T13:30:17.404 [Autodesk Desktop Service: 18312, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-03-22T13:30:17.404 [Autodesk Desktop Service: 18312, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-03-22T13:30:17.404 [Autodesk Desktop Service: 18312, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-03-22T13:30:17.404 [Autodesk Desktop Service: 18312, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-03-22T13:30:17.404 [Autodesk Desktop Service: 18312, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-03-22T13:30:17.404 [Autodesk Desktop Service: 18312, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-03-22T13:30:17.404 [Autodesk Desktop Service: 18312, single] [AutodeskDesktopService INFO] ==================================================================
+2025-03-22T13:30:17.485 [Autodesk Desktop Service: 18312, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-22T13:30:17.767 [Autodesk Desktop Service: 18312, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-03-22T13:30:17.767 [Autodesk Desktop Service: 18312, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-03-22T13:30:17.767 [Autodesk Desktop Service: 18312, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-03-22T13:30:17.837 [Autodesk Desktop Service: 18312, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-03-22T13:30:17.851 [Autodesk Desktop Service: 18312, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-03-22T13:30:17.851 [Autodesk Desktop Service: 18312, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-03-22T13:30:17.851 [Autodesk Desktop Service: 18312, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  3613 
+2025-03-22T13:30:17.851 [Autodesk Desktop Service: 18312, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-03-22T13:30:17.923 [Autodesk Desktop Service: 18312, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-22T13:30:17.940 [Autodesk Desktop Service: 18312, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-03-22T13:30:17.940 [Autodesk Desktop Service: 18312, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-03-22T13:30:17.940 [Autodesk Desktop Service: 18312, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-03-23T12:40:02.083 [Autodesk Desktop Service: 24456, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-03-23T12:40:02.085 [Autodesk Desktop Service: 24456, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-03-23T12:40:02.085 [Autodesk Desktop Service: 24456, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-03-23T12:40:02.085 [Autodesk Desktop Service: 24456, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-03-23T12:40:02.085 [Autodesk Desktop Service: 24456, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-03-23T12:40:02.085 [Autodesk Desktop Service: 24456, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-03-23T12:40:02.085 [Autodesk Desktop Service: 24456, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-03-23T12:40:02.085 [Autodesk Desktop Service: 24456, single] [AutodeskDesktopService INFO] ==================================================================
+2025-03-23T12:40:02.183 [Autodesk Desktop Service: 24456, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-23T12:40:02.522 [Autodesk Desktop Service: 24456, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-03-23T12:40:02.522 [Autodesk Desktop Service: 24456, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-03-23T12:40:02.522 [Autodesk Desktop Service: 24456, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-03-23T12:40:02.612 [Autodesk Desktop Service: 24456, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-03-23T12:40:02.635 [Autodesk Desktop Service: 24456, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-03-23T12:40:02.635 [Autodesk Desktop Service: 24456, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-03-23T12:40:02.636 [Autodesk Desktop Service: 24456, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  3769 
+2025-03-23T12:40:02.636 [Autodesk Desktop Service: 24456, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-03-23T12:40:02.757 [Autodesk Desktop Service: 24456, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-23T12:40:02.776 [Autodesk Desktop Service: 24456, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-03-23T12:40:02.776 [Autodesk Desktop Service: 24456, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-03-23T12:40:02.776 [Autodesk Desktop Service: 24456, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-03-24T09:09:21.367 [Autodesk Desktop Service: 21132, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-03-24T09:09:21.369 [Autodesk Desktop Service: 21132, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-03-24T09:09:21.369 [Autodesk Desktop Service: 21132, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-03-24T09:09:21.369 [Autodesk Desktop Service: 21132, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-03-24T09:09:21.369 [Autodesk Desktop Service: 21132, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-03-24T09:09:21.369 [Autodesk Desktop Service: 21132, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-03-24T09:09:21.369 [Autodesk Desktop Service: 21132, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-03-24T09:09:21.369 [Autodesk Desktop Service: 21132, single] [AutodeskDesktopService INFO] ==================================================================
+2025-03-24T09:09:21.495 [Autodesk Desktop Service: 21132, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-24T09:09:21.808 [Autodesk Desktop Service: 21132, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-03-24T09:09:21.808 [Autodesk Desktop Service: 21132, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-03-24T09:09:21.808 [Autodesk Desktop Service: 21132, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-03-24T09:09:21.865 [Autodesk Desktop Service: 21132, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-03-24T09:09:21.880 [Autodesk Desktop Service: 21132, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-03-24T09:09:21.880 [Autodesk Desktop Service: 21132, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-03-24T09:09:21.880 [Autodesk Desktop Service: 21132, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  2491 
+2025-03-24T09:09:21.880 [Autodesk Desktop Service: 21132, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-03-24T09:09:22.070 [Autodesk Desktop Service: 21132, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-24T09:09:22.089 [Autodesk Desktop Service: 21132, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-03-24T09:09:22.089 [Autodesk Desktop Service: 21132, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-03-24T09:09:22.089 [Autodesk Desktop Service: 21132, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-03-25T08:43:22.526 [Autodesk Desktop Service: 27632, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-03-25T08:43:22.527 [Autodesk Desktop Service: 27632, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-03-25T08:43:22.527 [Autodesk Desktop Service: 27632, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-03-25T08:43:22.527 [Autodesk Desktop Service: 27632, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-03-25T08:43:22.527 [Autodesk Desktop Service: 27632, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-03-25T08:43:22.527 [Autodesk Desktop Service: 27632, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-03-25T08:43:22.527 [Autodesk Desktop Service: 27632, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-03-25T08:43:22.527 [Autodesk Desktop Service: 27632, single] [AutodeskDesktopService INFO] ==================================================================
+2025-03-25T08:43:22.675 [Autodesk Desktop Service: 27632, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-25T08:43:23.030 [Autodesk Desktop Service: 27632, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-03-25T08:43:23.031 [Autodesk Desktop Service: 27632, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-03-25T08:43:23.031 [Autodesk Desktop Service: 27632, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-03-25T08:43:23.113 [Autodesk Desktop Service: 27632, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-03-25T08:43:23.130 [Autodesk Desktop Service: 27632, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-03-25T08:43:23.130 [Autodesk Desktop Service: 27632, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-03-25T08:43:23.130 [Autodesk Desktop Service: 27632, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  7406 
+2025-03-25T08:43:23.130 [Autodesk Desktop Service: 27632, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-03-25T08:43:23.332 [Autodesk Desktop Service: 27632, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-25T08:43:23.359 [Autodesk Desktop Service: 27632, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-03-25T08:43:23.359 [Autodesk Desktop Service: 27632, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-03-25T08:43:23.359 [Autodesk Desktop Service: 27632, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-03-25T22:18:45.811 [Autodesk Desktop Service: 32700, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-03-25T22:18:45.812 [Autodesk Desktop Service: 32700, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-03-25T22:18:45.812 [Autodesk Desktop Service: 32700, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-03-25T22:18:45.812 [Autodesk Desktop Service: 32700, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-03-25T22:18:45.812 [Autodesk Desktop Service: 32700, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-03-25T22:18:45.812 [Autodesk Desktop Service: 32700, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-03-25T22:18:45.812 [Autodesk Desktop Service: 32700, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-03-25T22:18:45.812 [Autodesk Desktop Service: 32700, single] [AutodeskDesktopService INFO] ==================================================================
+2025-03-25T22:18:45.999 [Autodesk Desktop Service: 32700, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-25T22:18:46.387 [Autodesk Desktop Service: 32700, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-03-25T22:18:46.387 [Autodesk Desktop Service: 32700, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-03-25T22:18:46.387 [Autodesk Desktop Service: 32700, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-03-25T22:18:46.501 [Autodesk Desktop Service: 32700, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-03-25T22:18:46.525 [Autodesk Desktop Service: 32700, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-03-25T22:18:46.525 [Autodesk Desktop Service: 32700, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-03-25T22:18:46.525 [Autodesk Desktop Service: 32700, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  3328 
+2025-03-25T22:18:46.525 [Autodesk Desktop Service: 32700, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-03-25T22:18:46.784 [Autodesk Desktop Service: 32700, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-25T22:18:46.812 [Autodesk Desktop Service: 32700, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-03-25T22:18:46.813 [Autodesk Desktop Service: 32700, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-03-25T22:18:46.813 [Autodesk Desktop Service: 32700, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-03-26T09:27:04.652 [Autodesk Desktop Service: 31052, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-03-26T09:27:04.653 [Autodesk Desktop Service: 31052, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-03-26T09:27:04.653 [Autodesk Desktop Service: 31052, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-03-26T09:27:04.653 [Autodesk Desktop Service: 31052, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-03-26T09:27:04.653 [Autodesk Desktop Service: 31052, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-03-26T09:27:04.653 [Autodesk Desktop Service: 31052, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-03-26T09:27:04.653 [Autodesk Desktop Service: 31052, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-03-26T09:27:04.653 [Autodesk Desktop Service: 31052, single] [AutodeskDesktopService INFO] ==================================================================
+2025-03-26T09:27:04.731 [Autodesk Desktop Service: 31052, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-26T09:27:05.102 [Autodesk Desktop Service: 31052, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-03-26T09:27:05.102 [Autodesk Desktop Service: 31052, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-03-26T09:27:05.103 [Autodesk Desktop Service: 31052, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-03-26T09:27:05.108 [Autodesk Desktop Service: 31052, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-03-26T09:27:05.133 [Autodesk Desktop Service: 31052, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-03-26T09:27:05.133 [Autodesk Desktop Service: 31052, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-03-26T09:27:05.133 [Autodesk Desktop Service: 31052, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  3202 
+2025-03-26T09:27:05.133 [Autodesk Desktop Service: 31052, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-03-26T09:27:05.294 [Autodesk Desktop Service: 31052, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-26T09:27:05.313 [Autodesk Desktop Service: 31052, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-03-26T09:27:05.313 [Autodesk Desktop Service: 31052, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-03-26T09:27:05.313 [Autodesk Desktop Service: 31052, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-03-27T19:19:53.842 [Autodesk Desktop Service: 76256, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-03-27T19:19:53.843 [Autodesk Desktop Service: 76256, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-03-27T19:19:53.843 [Autodesk Desktop Service: 76256, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-03-27T19:19:53.843 [Autodesk Desktop Service: 76256, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-03-27T19:19:53.843 [Autodesk Desktop Service: 76256, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-03-27T19:19:53.843 [Autodesk Desktop Service: 76256, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-03-27T19:19:53.843 [Autodesk Desktop Service: 76256, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-03-27T19:19:53.843 [Autodesk Desktop Service: 76256, single] [AutodeskDesktopService INFO] ==================================================================
+2025-03-27T19:19:53.979 [Autodesk Desktop Service: 76256, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-27T19:19:54.315 [Autodesk Desktop Service: 76256, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-03-27T19:19:54.315 [Autodesk Desktop Service: 76256, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-03-27T19:19:54.315 [Autodesk Desktop Service: 76256, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-03-27T19:19:54.391 [Autodesk Desktop Service: 76256, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-03-27T19:19:54.402 [Autodesk Desktop Service: 76256, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-03-27T19:19:54.402 [Autodesk Desktop Service: 76256, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-03-27T19:19:54.402 [Autodesk Desktop Service: 76256, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  8285 
+2025-03-27T19:19:54.402 [Autodesk Desktop Service: 76256, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-03-27T19:19:54.567 [Autodesk Desktop Service: 76256, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-27T19:19:54.605 [Autodesk Desktop Service: 76256, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-03-27T19:19:54.606 [Autodesk Desktop Service: 76256, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-03-27T19:19:54.606 [Autodesk Desktop Service: 76256, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-03-29T09:13:27.295 [Autodesk Desktop Service: 5292, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-03-29T09:13:27.296 [Autodesk Desktop Service: 5292, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-03-29T09:13:27.296 [Autodesk Desktop Service: 5292, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-03-29T09:13:27.296 [Autodesk Desktop Service: 5292, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-03-29T09:13:27.296 [Autodesk Desktop Service: 5292, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-03-29T09:13:27.296 [Autodesk Desktop Service: 5292, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-03-29T09:13:27.296 [Autodesk Desktop Service: 5292, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-03-29T09:13:27.296 [Autodesk Desktop Service: 5292, single] [AutodeskDesktopService INFO] ==================================================================
+2025-03-29T09:13:27.430 [Autodesk Desktop Service: 5292, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-29T09:13:27.745 [Autodesk Desktop Service: 5292, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-03-29T09:13:27.745 [Autodesk Desktop Service: 5292, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-03-29T09:13:27.745 [Autodesk Desktop Service: 5292, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-03-29T09:13:27.819 [Autodesk Desktop Service: 5292, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-03-29T09:13:27.837 [Autodesk Desktop Service: 5292, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-03-29T09:13:27.837 [Autodesk Desktop Service: 5292, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-03-29T09:13:27.837 [Autodesk Desktop Service: 5292, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  5001 
+2025-03-29T09:13:27.837 [Autodesk Desktop Service: 5292, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-03-29T09:13:28.051 [Autodesk Desktop Service: 5292, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-29T09:13:28.077 [Autodesk Desktop Service: 5292, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-03-29T09:13:28.077 [Autodesk Desktop Service: 5292, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-03-29T09:13:28.077 [Autodesk Desktop Service: 5292, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-03-29T11:57:01.776 [Autodesk Desktop Service: 13132, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-03-29T11:57:01.777 [Autodesk Desktop Service: 13132, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-03-29T11:57:01.777 [Autodesk Desktop Service: 13132, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-03-29T11:57:01.777 [Autodesk Desktop Service: 13132, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-03-29T11:57:01.777 [Autodesk Desktop Service: 13132, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-03-29T11:57:01.777 [Autodesk Desktop Service: 13132, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-03-29T11:57:01.777 [Autodesk Desktop Service: 13132, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-03-29T11:57:01.777 [Autodesk Desktop Service: 13132, single] [AutodeskDesktopService INFO] ==================================================================
+2025-03-29T11:57:01.913 [Autodesk Desktop Service: 13132, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-29T11:57:02.217 [Autodesk Desktop Service: 13132, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-03-29T11:57:02.217 [Autodesk Desktop Service: 13132, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-03-29T11:57:02.219 [Autodesk Desktop Service: 13132, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-03-29T11:57:02.234 [Autodesk Desktop Service: 13132, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-03-29T11:57:02.250 [Autodesk Desktop Service: 13132, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-03-29T11:57:02.250 [Autodesk Desktop Service: 13132, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-03-29T11:57:02.250 [Autodesk Desktop Service: 13132, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  4285 
+2025-03-29T11:57:02.250 [Autodesk Desktop Service: 13132, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-03-29T11:57:02.442 [Autodesk Desktop Service: 13132, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-29T11:57:02.461 [Autodesk Desktop Service: 13132, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-03-29T11:57:02.461 [Autodesk Desktop Service: 13132, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-03-29T11:57:02.461 [Autodesk Desktop Service: 13132, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-03-29T12:04:32.575 [Autodesk Desktop Service: 16732, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-03-29T12:04:32.576 [Autodesk Desktop Service: 16732, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-03-29T12:04:32.576 [Autodesk Desktop Service: 16732, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-03-29T12:04:32.576 [Autodesk Desktop Service: 16732, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-03-29T12:04:32.576 [Autodesk Desktop Service: 16732, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-03-29T12:04:32.576 [Autodesk Desktop Service: 16732, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-03-29T12:04:32.577 [Autodesk Desktop Service: 16732, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-03-29T12:04:32.577 [Autodesk Desktop Service: 16732, single] [AutodeskDesktopService INFO] ==================================================================
+2025-03-29T12:04:32.706 [Autodesk Desktop Service: 16732, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-29T12:04:33.020 [Autodesk Desktop Service: 16732, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-03-29T12:04:33.020 [Autodesk Desktop Service: 16732, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-03-29T12:04:33.022 [Autodesk Desktop Service: 16732, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-03-29T12:04:33.032 [Autodesk Desktop Service: 16732, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-03-29T12:04:33.045 [Autodesk Desktop Service: 16732, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-03-29T12:04:33.045 [Autodesk Desktop Service: 16732, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-03-29T12:04:33.046 [Autodesk Desktop Service: 16732, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  5757 
+2025-03-29T12:04:33.046 [Autodesk Desktop Service: 16732, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-03-29T12:04:33.204 [Autodesk Desktop Service: 16732, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-29T12:04:33.220 [Autodesk Desktop Service: 16732, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-03-29T12:04:33.220 [Autodesk Desktop Service: 16732, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-03-29T12:04:33.220 [Autodesk Desktop Service: 16732, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-03-29T21:49:56.182 [Autodesk Desktop Service: 23268, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-03-29T21:49:56.184 [Autodesk Desktop Service: 23268, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-03-29T21:49:56.184 [Autodesk Desktop Service: 23268, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-03-29T21:49:56.184 [Autodesk Desktop Service: 23268, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-03-29T21:49:56.184 [Autodesk Desktop Service: 23268, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-03-29T21:49:56.184 [Autodesk Desktop Service: 23268, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-03-29T21:49:56.184 [Autodesk Desktop Service: 23268, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-03-29T21:49:56.184 [Autodesk Desktop Service: 23268, single] [AutodeskDesktopService INFO] ==================================================================
+2025-03-29T21:49:56.351 [Autodesk Desktop Service: 23268, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-29T21:49:56.752 [Autodesk Desktop Service: 23268, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-03-29T21:49:56.752 [Autodesk Desktop Service: 23268, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-03-29T21:49:56.752 [Autodesk Desktop Service: 23268, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-03-29T21:49:56.763 [Autodesk Desktop Service: 23268, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-03-29T21:49:56.776 [Autodesk Desktop Service: 23268, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-03-29T21:49:56.776 [Autodesk Desktop Service: 23268, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-03-29T21:49:56.776 [Autodesk Desktop Service: 23268, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  2150 
+2025-03-29T21:49:56.776 [Autodesk Desktop Service: 23268, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-03-29T21:49:56.986 [Autodesk Desktop Service: 23268, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-29T21:49:57.011 [Autodesk Desktop Service: 23268, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-03-29T21:49:57.012 [Autodesk Desktop Service: 23268, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-03-29T21:49:57.012 [Autodesk Desktop Service: 23268, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-03-30T16:13:14.403 [Autodesk Desktop Service: 14644, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-03-30T16:13:14.404 [Autodesk Desktop Service: 14644, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-03-30T16:13:14.404 [Autodesk Desktop Service: 14644, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-03-30T16:13:14.404 [Autodesk Desktop Service: 14644, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-03-30T16:13:14.404 [Autodesk Desktop Service: 14644, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-03-30T16:13:14.404 [Autodesk Desktop Service: 14644, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-03-30T16:13:14.404 [Autodesk Desktop Service: 14644, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-03-30T16:13:14.404 [Autodesk Desktop Service: 14644, single] [AutodeskDesktopService INFO] ==================================================================
+2025-03-30T16:13:14.470 [Autodesk Desktop Service: 14644, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-30T16:13:14.661 [Autodesk Desktop Service: 14644, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-03-30T16:13:14.661 [Autodesk Desktop Service: 14644, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-03-30T16:13:14.661 [Autodesk Desktop Service: 14644, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-03-30T16:13:14.663 [Autodesk Desktop Service: 14644, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-03-30T16:13:14.674 [Autodesk Desktop Service: 14644, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-03-30T16:13:14.674 [Autodesk Desktop Service: 14644, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-03-30T16:13:14.674 [Autodesk Desktop Service: 14644, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  8949 
+2025-03-30T16:13:14.674 [Autodesk Desktop Service: 14644, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-03-30T16:13:14.773 [Autodesk Desktop Service: 14644, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-30T16:13:14.800 [Autodesk Desktop Service: 14644, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-03-30T16:13:14.800 [Autodesk Desktop Service: 14644, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-03-30T16:13:14.800 [Autodesk Desktop Service: 14644, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-03-31T14:43:56.776 [Autodesk Desktop Service: 13820, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-03-31T14:43:56.777 [Autodesk Desktop Service: 13820, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-03-31T14:43:56.777 [Autodesk Desktop Service: 13820, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-03-31T14:43:56.777 [Autodesk Desktop Service: 13820, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-03-31T14:43:56.777 [Autodesk Desktop Service: 13820, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-03-31T14:43:56.777 [Autodesk Desktop Service: 13820, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-03-31T14:43:56.777 [Autodesk Desktop Service: 13820, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-03-31T14:43:56.777 [Autodesk Desktop Service: 13820, single] [AutodeskDesktopService INFO] ==================================================================
+2025-03-31T14:43:56.923 [Autodesk Desktop Service: 13820, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-31T14:43:57.268 [Autodesk Desktop Service: 13820, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-03-31T14:43:57.268 [Autodesk Desktop Service: 13820, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-03-31T14:43:57.268 [Autodesk Desktop Service: 13820, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-03-31T14:43:57.270 [Autodesk Desktop Service: 13820, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-03-31T14:43:57.290 [Autodesk Desktop Service: 13820, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-03-31T14:43:57.290 [Autodesk Desktop Service: 13820, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-03-31T14:43:57.290 [Autodesk Desktop Service: 13820, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  1457 
+2025-03-31T14:43:57.291 [Autodesk Desktop Service: 13820, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-03-31T14:43:57.551 [Autodesk Desktop Service: 13820, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-31T14:43:57.580 [Autodesk Desktop Service: 13820, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-03-31T14:43:57.580 [Autodesk Desktop Service: 13820, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-03-31T14:43:57.580 [Autodesk Desktop Service: 13820, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-03-31T16:34:37.426 [Autodesk Desktop Service: 18372, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-03-31T16:34:37.427 [Autodesk Desktop Service: 18372, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-03-31T16:34:37.427 [Autodesk Desktop Service: 18372, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-03-31T16:34:37.427 [Autodesk Desktop Service: 18372, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-03-31T16:34:37.427 [Autodesk Desktop Service: 18372, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-03-31T16:34:37.427 [Autodesk Desktop Service: 18372, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-03-31T16:34:37.427 [Autodesk Desktop Service: 18372, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-03-31T16:34:37.427 [Autodesk Desktop Service: 18372, single] [AutodeskDesktopService INFO] ==================================================================
+2025-03-31T16:34:37.512 [Autodesk Desktop Service: 18372, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-31T16:34:37.741 [Autodesk Desktop Service: 18372, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-03-31T16:34:37.741 [Autodesk Desktop Service: 18372, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-03-31T16:34:37.741 [Autodesk Desktop Service: 18372, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-03-31T16:34:37.750 [Autodesk Desktop Service: 18372, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-03-31T16:34:37.758 [Autodesk Desktop Service: 18372, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-03-31T16:34:37.758 [Autodesk Desktop Service: 18372, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-03-31T16:34:37.758 [Autodesk Desktop Service: 18372, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  373 
+2025-03-31T16:34:37.758 [Autodesk Desktop Service: 18372, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-03-31T16:34:37.827 [Autodesk Desktop Service: 18372, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-31T16:34:37.842 [Autodesk Desktop Service: 18372, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-03-31T16:34:37.842 [Autodesk Desktop Service: 18372, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-03-31T16:34:37.842 [Autodesk Desktop Service: 18372, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-03-31T21:38:37.225 [Autodesk Desktop Service: 1236, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-03-31T21:38:37.226 [Autodesk Desktop Service: 1236, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-03-31T21:38:37.226 [Autodesk Desktop Service: 1236, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-03-31T21:38:37.226 [Autodesk Desktop Service: 1236, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-03-31T21:38:37.226 [Autodesk Desktop Service: 1236, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-03-31T21:38:37.226 [Autodesk Desktop Service: 1236, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-03-31T21:38:37.226 [Autodesk Desktop Service: 1236, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-03-31T21:38:37.226 [Autodesk Desktop Service: 1236, single] [AutodeskDesktopService INFO] ==================================================================
+2025-03-31T21:38:37.345 [Autodesk Desktop Service: 1236, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-31T21:38:37.635 [Autodesk Desktop Service: 1236, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-03-31T21:38:37.635 [Autodesk Desktop Service: 1236, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-03-31T21:38:37.635 [Autodesk Desktop Service: 1236, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-03-31T21:38:37.647 [Autodesk Desktop Service: 1236, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-03-31T21:38:37.655 [Autodesk Desktop Service: 1236, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-03-31T21:38:37.655 [Autodesk Desktop Service: 1236, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-03-31T21:38:37.655 [Autodesk Desktop Service: 1236, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  7169 
+2025-03-31T21:38:37.655 [Autodesk Desktop Service: 1236, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-03-31T21:38:37.871 [Autodesk Desktop Service: 1236, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-03-31T21:38:37.886 [Autodesk Desktop Service: 1236, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-03-31T21:38:37.886 [Autodesk Desktop Service: 1236, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-03-31T21:38:37.886 [Autodesk Desktop Service: 1236, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-04-01T14:40:55.801 [Autodesk Desktop Service: 9692, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-04-01T14:40:55.802 [Autodesk Desktop Service: 9692, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-04-01T14:40:55.802 [Autodesk Desktop Service: 9692, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-04-01T14:40:55.802 [Autodesk Desktop Service: 9692, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-04-01T14:40:55.802 [Autodesk Desktop Service: 9692, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-04-01T14:40:55.802 [Autodesk Desktop Service: 9692, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-04-01T14:40:55.802 [Autodesk Desktop Service: 9692, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-04-01T14:40:55.802 [Autodesk Desktop Service: 9692, single] [AutodeskDesktopService INFO] ==================================================================
+2025-04-01T14:40:55.875 [Autodesk Desktop Service: 9692, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-01T14:40:56.143 [Autodesk Desktop Service: 9692, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-04-01T14:40:56.143 [Autodesk Desktop Service: 9692, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-04-01T14:40:56.143 [Autodesk Desktop Service: 9692, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-04-01T14:40:56.146 [Autodesk Desktop Service: 9692, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-04-01T14:40:56.148 [Autodesk Desktop Service: 9692, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-04-01T14:40:56.148 [Autodesk Desktop Service: 9692, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-04-01T14:40:56.149 [Autodesk Desktop Service: 9692, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  868 
+2025-04-01T14:40:56.149 [Autodesk Desktop Service: 9692, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-04-01T14:40:56.322 [Autodesk Desktop Service: 9692, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-01T14:40:56.350 [Autodesk Desktop Service: 9692, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-04-01T14:40:56.350 [Autodesk Desktop Service: 9692, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-04-01T14:40:56.350 [Autodesk Desktop Service: 9692, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-04-02T08:45:30.906 [Autodesk Desktop Service: 16524, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-04-02T08:45:30.907 [Autodesk Desktop Service: 16524, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-04-02T08:45:30.907 [Autodesk Desktop Service: 16524, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-04-02T08:45:30.907 [Autodesk Desktop Service: 16524, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-04-02T08:45:30.908 [Autodesk Desktop Service: 16524, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-04-02T08:45:30.908 [Autodesk Desktop Service: 16524, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-04-02T08:45:30.908 [Autodesk Desktop Service: 16524, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-04-02T08:45:30.908 [Autodesk Desktop Service: 16524, single] [AutodeskDesktopService INFO] ==================================================================
+2025-04-02T08:45:31.056 [Autodesk Desktop Service: 16524, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-02T08:45:31.341 [Autodesk Desktop Service: 16524, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-04-02T08:45:31.341 [Autodesk Desktop Service: 16524, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-04-02T08:45:31.341 [Autodesk Desktop Service: 16524, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-04-02T08:45:31.349 [Autodesk Desktop Service: 16524, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-04-02T08:45:31.363 [Autodesk Desktop Service: 16524, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-04-02T08:45:31.363 [Autodesk Desktop Service: 16524, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-04-02T08:45:31.364 [Autodesk Desktop Service: 16524, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  4000 
+2025-04-02T08:45:31.364 [Autodesk Desktop Service: 16524, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-04-02T08:45:31.518 [Autodesk Desktop Service: 16524, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-02T08:45:31.540 [Autodesk Desktop Service: 16524, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-04-02T08:45:31.540 [Autodesk Desktop Service: 16524, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-04-02T08:45:31.540 [Autodesk Desktop Service: 16524, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-04-02T10:07:59.388 [Autodesk Desktop Service: 27024, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-04-02T10:07:59.389 [Autodesk Desktop Service: 27024, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-04-02T10:07:59.389 [Autodesk Desktop Service: 27024, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-04-02T10:07:59.389 [Autodesk Desktop Service: 27024, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-04-02T10:07:59.389 [Autodesk Desktop Service: 27024, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-04-02T10:07:59.389 [Autodesk Desktop Service: 27024, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-04-02T10:07:59.389 [Autodesk Desktop Service: 27024, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-04-02T10:07:59.389 [Autodesk Desktop Service: 27024, single] [AutodeskDesktopService INFO] ==================================================================
+2025-04-02T10:07:59.470 [Autodesk Desktop Service: 27024, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-02T10:07:59.768 [Autodesk Desktop Service: 27024, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-04-02T10:07:59.768 [Autodesk Desktop Service: 27024, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-04-02T10:07:59.770 [Autodesk Desktop Service: 27024, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-04-02T10:07:59.781 [Autodesk Desktop Service: 27024, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-04-02T10:07:59.802 [Autodesk Desktop Service: 27024, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-04-02T10:07:59.802 [Autodesk Desktop Service: 27024, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-04-02T10:07:59.802 [Autodesk Desktop Service: 27024, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  158 
+2025-04-02T10:07:59.802 [Autodesk Desktop Service: 27024, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-04-02T10:07:59.908 [Autodesk Desktop Service: 27024, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-02T10:07:59.938 [Autodesk Desktop Service: 27024, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-04-02T10:07:59.938 [Autodesk Desktop Service: 27024, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-04-02T10:07:59.938 [Autodesk Desktop Service: 27024, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-04-03T20:03:14.994 [Autodesk Desktop Service: 26896, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-04-03T20:03:14.996 [Autodesk Desktop Service: 26896, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-04-03T20:03:14.996 [Autodesk Desktop Service: 26896, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-04-03T20:03:14.996 [Autodesk Desktop Service: 26896, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-04-03T20:03:14.996 [Autodesk Desktop Service: 26896, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-04-03T20:03:14.997 [Autodesk Desktop Service: 26896, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-04-03T20:03:14.997 [Autodesk Desktop Service: 26896, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-04-03T20:03:14.997 [Autodesk Desktop Service: 26896, single] [AutodeskDesktopService INFO] ==================================================================
+2025-04-03T20:03:15.218 [Autodesk Desktop Service: 26896, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-03T20:03:15.713 [Autodesk Desktop Service: 26896, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-04-03T20:03:15.713 [Autodesk Desktop Service: 26896, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-04-03T20:03:15.714 [Autodesk Desktop Service: 26896, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-04-03T20:03:15.725 [Autodesk Desktop Service: 26896, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-04-03T20:03:15.755 [Autodesk Desktop Service: 26896, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-04-03T20:03:15.755 [Autodesk Desktop Service: 26896, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-04-03T20:03:15.756 [Autodesk Desktop Service: 26896, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  2953 
+2025-04-03T20:03:15.756 [Autodesk Desktop Service: 26896, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-04-03T20:03:15.882 [Autodesk Desktop Service: 26896, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-03T20:03:15.912 [Autodesk Desktop Service: 26896, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-04-03T20:03:15.913 [Autodesk Desktop Service: 26896, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-04-03T20:03:15.913 [Autodesk Desktop Service: 26896, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-04-03T21:47:37.074 [Autodesk Desktop Service: 24848, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-04-03T21:47:37.076 [Autodesk Desktop Service: 24848, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-04-03T21:47:37.076 [Autodesk Desktop Service: 24848, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-04-03T21:47:37.076 [Autodesk Desktop Service: 24848, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-04-03T21:47:37.076 [Autodesk Desktop Service: 24848, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-04-03T21:47:37.076 [Autodesk Desktop Service: 24848, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-04-03T21:47:37.076 [Autodesk Desktop Service: 24848, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-04-03T21:47:37.076 [Autodesk Desktop Service: 24848, single] [AutodeskDesktopService INFO] ==================================================================
+2025-04-03T21:47:37.164 [Autodesk Desktop Service: 24848, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-03T21:47:37.454 [Autodesk Desktop Service: 24848, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-04-03T21:47:37.454 [Autodesk Desktop Service: 24848, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-04-03T21:47:37.455 [Autodesk Desktop Service: 24848, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-04-03T21:47:37.497 [Autodesk Desktop Service: 24848, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-04-03T21:47:37.522 [Autodesk Desktop Service: 24848, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-04-03T21:47:37.522 [Autodesk Desktop Service: 24848, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-04-03T21:47:37.522 [Autodesk Desktop Service: 24848, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  3403 
+2025-04-03T21:47:37.522 [Autodesk Desktop Service: 24848, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-04-03T21:47:37.736 [Autodesk Desktop Service: 24848, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-03T21:47:37.753 [Autodesk Desktop Service: 24848, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-04-03T21:47:37.753 [Autodesk Desktop Service: 24848, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-04-03T21:47:37.754 [Autodesk Desktop Service: 24848, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-04-03T22:20:19.692 [Autodesk Desktop Service: 29988, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-04-03T22:20:19.694 [Autodesk Desktop Service: 29988, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-04-03T22:20:19.694 [Autodesk Desktop Service: 29988, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-04-03T22:20:19.694 [Autodesk Desktop Service: 29988, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-04-03T22:20:19.694 [Autodesk Desktop Service: 29988, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-04-03T22:20:19.694 [Autodesk Desktop Service: 29988, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-04-03T22:20:19.694 [Autodesk Desktop Service: 29988, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-04-03T22:20:19.694 [Autodesk Desktop Service: 29988, single] [AutodeskDesktopService INFO] ==================================================================
+2025-04-03T22:20:19.771 [Autodesk Desktop Service: 29988, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-03T22:20:20.059 [Autodesk Desktop Service: 29988, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-04-03T22:20:20.059 [Autodesk Desktop Service: 29988, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-04-03T22:20:20.060 [Autodesk Desktop Service: 29988, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-04-03T22:20:20.078 [Autodesk Desktop Service: 29988, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-04-03T22:20:20.109 [Autodesk Desktop Service: 29988, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-04-03T22:20:20.110 [Autodesk Desktop Service: 29988, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-04-03T22:20:20.110 [Autodesk Desktop Service: 29988, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  9813 
+2025-04-03T22:20:20.111 [Autodesk Desktop Service: 29988, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-04-03T22:20:20.263 [Autodesk Desktop Service: 29988, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-03T22:20:20.280 [Autodesk Desktop Service: 29988, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-04-03T22:20:20.280 [Autodesk Desktop Service: 29988, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-04-03T22:20:20.280 [Autodesk Desktop Service: 29988, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-04-06T13:55:08.069 [Autodesk Desktop Service: 14068, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-04-06T13:55:08.071 [Autodesk Desktop Service: 14068, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-04-06T13:55:08.071 [Autodesk Desktop Service: 14068, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-04-06T13:55:08.071 [Autodesk Desktop Service: 14068, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-04-06T13:55:08.071 [Autodesk Desktop Service: 14068, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-04-06T13:55:08.071 [Autodesk Desktop Service: 14068, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-04-06T13:55:08.072 [Autodesk Desktop Service: 14068, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-04-06T13:55:08.072 [Autodesk Desktop Service: 14068, single] [AutodeskDesktopService INFO] ==================================================================
+2025-04-06T13:55:08.141 [Autodesk Desktop Service: 14068, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-06T13:55:08.397 [Autodesk Desktop Service: 14068, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-04-06T13:55:08.397 [Autodesk Desktop Service: 14068, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-04-06T13:55:08.399 [Autodesk Desktop Service: 14068, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-04-06T13:55:08.402 [Autodesk Desktop Service: 14068, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-04-06T13:55:08.406 [Autodesk Desktop Service: 14068, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-04-06T13:55:08.406 [Autodesk Desktop Service: 14068, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-04-06T13:55:08.406 [Autodesk Desktop Service: 14068, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  3601 
+2025-04-06T13:55:08.407 [Autodesk Desktop Service: 14068, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-04-06T13:55:08.524 [Autodesk Desktop Service: 14068, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-06T13:55:08.541 [Autodesk Desktop Service: 14068, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-04-06T13:55:08.541 [Autodesk Desktop Service: 14068, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-04-06T13:55:08.541 [Autodesk Desktop Service: 14068, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-04-07T10:43:14.446 [Autodesk Desktop Service: 17052, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-04-07T10:43:14.447 [Autodesk Desktop Service: 17052, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-04-07T10:43:14.447 [Autodesk Desktop Service: 17052, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-04-07T10:43:14.447 [Autodesk Desktop Service: 17052, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-04-07T10:43:14.448 [Autodesk Desktop Service: 17052, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-04-07T10:43:14.448 [Autodesk Desktop Service: 17052, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-04-07T10:43:14.448 [Autodesk Desktop Service: 17052, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-04-07T10:43:14.448 [Autodesk Desktop Service: 17052, single] [AutodeskDesktopService INFO] ==================================================================
+2025-04-07T10:43:14.603 [Autodesk Desktop Service: 17052, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-07T10:43:14.952 [Autodesk Desktop Service: 17052, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-04-07T10:43:14.952 [Autodesk Desktop Service: 17052, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-04-07T10:43:14.954 [Autodesk Desktop Service: 17052, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-04-07T10:43:14.964 [Autodesk Desktop Service: 17052, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-04-07T10:43:14.982 [Autodesk Desktop Service: 17052, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-04-07T10:43:14.982 [Autodesk Desktop Service: 17052, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-04-07T10:43:14.983 [Autodesk Desktop Service: 17052, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  6003 
+2025-04-07T10:43:14.983 [Autodesk Desktop Service: 17052, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-04-07T10:43:15.066 [Autodesk Desktop Service: 17052, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-07T10:43:15.085 [Autodesk Desktop Service: 17052, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-04-07T10:43:15.085 [Autodesk Desktop Service: 17052, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-04-07T10:43:15.085 [Autodesk Desktop Service: 17052, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-04-09T10:03:28.021 [Autodesk Desktop Service: 14624, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-04-09T10:03:28.024 [Autodesk Desktop Service: 14624, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-04-09T10:03:28.024 [Autodesk Desktop Service: 14624, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-04-09T10:03:28.024 [Autodesk Desktop Service: 14624, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-04-09T10:03:28.024 [Autodesk Desktop Service: 14624, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-04-09T10:03:28.024 [Autodesk Desktop Service: 14624, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-04-09T10:03:28.024 [Autodesk Desktop Service: 14624, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-04-09T10:03:28.024 [Autodesk Desktop Service: 14624, single] [AutodeskDesktopService INFO] ==================================================================
+2025-04-09T10:03:28.172 [Autodesk Desktop Service: 14624, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-09T10:03:28.508 [Autodesk Desktop Service: 14624, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-04-09T10:03:28.508 [Autodesk Desktop Service: 14624, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-04-09T10:03:28.510 [Autodesk Desktop Service: 14624, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-04-09T10:03:28.521 [Autodesk Desktop Service: 14624, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-04-09T10:03:28.539 [Autodesk Desktop Service: 14624, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-04-09T10:03:28.539 [Autodesk Desktop Service: 14624, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-04-09T10:03:28.539 [Autodesk Desktop Service: 14624, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  5447 
+2025-04-09T10:03:28.539 [Autodesk Desktop Service: 14624, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-04-09T10:03:28.645 [Autodesk Desktop Service: 14624, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-09T10:03:28.669 [Autodesk Desktop Service: 14624, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-04-09T10:03:28.669 [Autodesk Desktop Service: 14624, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-04-09T10:03:28.670 [Autodesk Desktop Service: 14624, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-04-09T16:47:25.126 [Autodesk Desktop Service: 19688, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-04-09T16:47:25.127 [Autodesk Desktop Service: 19688, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-04-09T16:47:25.127 [Autodesk Desktop Service: 19688, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-04-09T16:47:25.127 [Autodesk Desktop Service: 19688, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-04-09T16:47:25.127 [Autodesk Desktop Service: 19688, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-04-09T16:47:25.128 [Autodesk Desktop Service: 19688, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-04-09T16:47:25.128 [Autodesk Desktop Service: 19688, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-04-09T16:47:25.128 [Autodesk Desktop Service: 19688, single] [AutodeskDesktopService INFO] ==================================================================
+2025-04-09T16:47:25.245 [Autodesk Desktop Service: 19688, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-09T16:47:25.576 [Autodesk Desktop Service: 19688, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-04-09T16:47:25.576 [Autodesk Desktop Service: 19688, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-04-09T16:47:25.576 [Autodesk Desktop Service: 19688, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-04-09T16:47:25.588 [Autodesk Desktop Service: 19688, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-04-09T16:47:25.599 [Autodesk Desktop Service: 19688, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-04-09T16:47:25.599 [Autodesk Desktop Service: 19688, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-04-09T16:47:25.599 [Autodesk Desktop Service: 19688, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  9059 
+2025-04-09T16:47:25.599 [Autodesk Desktop Service: 19688, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-04-09T16:47:25.669 [Autodesk Desktop Service: 19688, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-09T16:47:25.686 [Autodesk Desktop Service: 19688, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-04-09T16:47:25.686 [Autodesk Desktop Service: 19688, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-04-09T16:47:25.686 [Autodesk Desktop Service: 19688, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-04-09T18:54:40.482 [Autodesk Desktop Service: 15960, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-04-09T18:54:40.482 [Autodesk Desktop Service: 15960, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-04-09T18:54:40.482 [Autodesk Desktop Service: 15960, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-04-09T18:54:40.482 [Autodesk Desktop Service: 15960, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-04-09T18:54:40.482 [Autodesk Desktop Service: 15960, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-04-09T18:54:40.482 [Autodesk Desktop Service: 15960, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-04-09T18:54:40.483 [Autodesk Desktop Service: 15960, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-04-09T18:54:40.483 [Autodesk Desktop Service: 15960, single] [AutodeskDesktopService INFO] ==================================================================
+2025-04-09T18:54:40.606 [Autodesk Desktop Service: 15960, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-09T18:54:40.877 [Autodesk Desktop Service: 15960, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-04-09T18:54:40.877 [Autodesk Desktop Service: 15960, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-04-09T18:54:40.877 [Autodesk Desktop Service: 15960, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-04-09T18:54:40.888 [Autodesk Desktop Service: 15960, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-04-09T18:54:40.904 [Autodesk Desktop Service: 15960, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-04-09T18:54:40.904 [Autodesk Desktop Service: 15960, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-04-09T18:54:40.905 [Autodesk Desktop Service: 15960, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  1224 
+2025-04-09T18:54:40.905 [Autodesk Desktop Service: 15960, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-04-09T18:54:40.996 [Autodesk Desktop Service: 15960, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-09T18:54:41.031 [Autodesk Desktop Service: 15960, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-04-09T18:54:41.031 [Autodesk Desktop Service: 15960, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-04-09T18:54:41.031 [Autodesk Desktop Service: 15960, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-04-09T21:12:26.157 [Autodesk Desktop Service: 6912, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-04-09T21:12:26.159 [Autodesk Desktop Service: 6912, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-04-09T21:12:26.159 [Autodesk Desktop Service: 6912, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-04-09T21:12:26.159 [Autodesk Desktop Service: 6912, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-04-09T21:12:26.159 [Autodesk Desktop Service: 6912, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-04-09T21:12:26.159 [Autodesk Desktop Service: 6912, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-04-09T21:12:26.159 [Autodesk Desktop Service: 6912, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-04-09T21:12:26.159 [Autodesk Desktop Service: 6912, single] [AutodeskDesktopService INFO] ==================================================================
+2025-04-09T21:12:26.274 [Autodesk Desktop Service: 6912, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-09T21:12:26.575 [Autodesk Desktop Service: 6912, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-04-09T21:12:26.575 [Autodesk Desktop Service: 6912, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-04-09T21:12:26.575 [Autodesk Desktop Service: 6912, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-04-09T21:12:26.585 [Autodesk Desktop Service: 6912, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-04-09T21:12:26.594 [Autodesk Desktop Service: 6912, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-04-09T21:12:26.594 [Autodesk Desktop Service: 6912, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-04-09T21:12:26.594 [Autodesk Desktop Service: 6912, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  5449 
+2025-04-09T21:12:26.595 [Autodesk Desktop Service: 6912, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-04-09T21:12:26.675 [Autodesk Desktop Service: 6912, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-09T21:12:26.693 [Autodesk Desktop Service: 6912, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-04-09T21:12:26.693 [Autodesk Desktop Service: 6912, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-04-09T21:12:26.693 [Autodesk Desktop Service: 6912, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-04-10T08:30:45.814 [Autodesk Desktop Service: 23016, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-04-10T08:30:45.815 [Autodesk Desktop Service: 23016, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-04-10T08:30:45.816 [Autodesk Desktop Service: 23016, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-04-10T08:30:45.816 [Autodesk Desktop Service: 23016, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-04-10T08:30:45.816 [Autodesk Desktop Service: 23016, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-04-10T08:30:45.816 [Autodesk Desktop Service: 23016, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-04-10T08:30:45.816 [Autodesk Desktop Service: 23016, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-04-10T08:30:45.816 [Autodesk Desktop Service: 23016, single] [AutodeskDesktopService INFO] ==================================================================
+2025-04-10T08:30:45.906 [Autodesk Desktop Service: 23016, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-10T08:30:46.215 [Autodesk Desktop Service: 23016, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-04-10T08:30:46.215 [Autodesk Desktop Service: 23016, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-04-10T08:30:46.215 [Autodesk Desktop Service: 23016, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-04-10T08:30:46.226 [Autodesk Desktop Service: 23016, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-04-10T08:30:46.237 [Autodesk Desktop Service: 23016, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-04-10T08:30:46.237 [Autodesk Desktop Service: 23016, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-04-10T08:30:46.237 [Autodesk Desktop Service: 23016, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  7286 
+2025-04-10T08:30:46.237 [Autodesk Desktop Service: 23016, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-04-10T08:30:46.346 [Autodesk Desktop Service: 23016, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-10T08:30:46.376 [Autodesk Desktop Service: 23016, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-04-10T08:30:46.376 [Autodesk Desktop Service: 23016, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-04-10T08:30:46.377 [Autodesk Desktop Service: 23016, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-04-12T10:32:49.190 [Autodesk Desktop Service: 26112, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-04-12T10:32:49.192 [Autodesk Desktop Service: 26112, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-04-12T10:32:49.192 [Autodesk Desktop Service: 26112, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-04-12T10:32:49.192 [Autodesk Desktop Service: 26112, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-04-12T10:32:49.192 [Autodesk Desktop Service: 26112, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-04-12T10:32:49.192 [Autodesk Desktop Service: 26112, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-04-12T10:32:49.192 [Autodesk Desktop Service: 26112, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-04-12T10:32:49.192 [Autodesk Desktop Service: 26112, single] [AutodeskDesktopService INFO] ==================================================================
+2025-04-12T10:32:49.275 [Autodesk Desktop Service: 26112, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-12T10:32:49.517 [Autodesk Desktop Service: 26112, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-04-12T10:32:49.517 [Autodesk Desktop Service: 26112, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-04-12T10:32:49.517 [Autodesk Desktop Service: 26112, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-04-12T10:32:49.529 [Autodesk Desktop Service: 26112, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-04-12T10:32:49.552 [Autodesk Desktop Service: 26112, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-04-12T10:32:49.552 [Autodesk Desktop Service: 26112, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-04-12T10:32:49.553 [Autodesk Desktop Service: 26112, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  5668 
+2025-04-12T10:32:49.553 [Autodesk Desktop Service: 26112, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-04-12T10:32:49.653 [Autodesk Desktop Service: 26112, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-12T10:32:49.675 [Autodesk Desktop Service: 26112, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-04-12T10:32:49.675 [Autodesk Desktop Service: 26112, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-04-12T10:32:49.675 [Autodesk Desktop Service: 26112, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-04-12T15:39:49.292 [Autodesk Desktop Service: 26172, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-04-12T15:39:49.293 [Autodesk Desktop Service: 26172, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-04-12T15:39:49.293 [Autodesk Desktop Service: 26172, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-04-12T15:39:49.293 [Autodesk Desktop Service: 26172, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-04-12T15:39:49.293 [Autodesk Desktop Service: 26172, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-04-12T15:39:49.293 [Autodesk Desktop Service: 26172, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-04-12T15:39:49.293 [Autodesk Desktop Service: 26172, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-04-12T15:39:49.293 [Autodesk Desktop Service: 26172, single] [AutodeskDesktopService INFO] ==================================================================
+2025-04-12T15:39:49.412 [Autodesk Desktop Service: 26172, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-12T15:39:49.765 [Autodesk Desktop Service: 26172, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-04-12T15:39:49.765 [Autodesk Desktop Service: 26172, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-04-12T15:39:49.765 [Autodesk Desktop Service: 26172, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-04-12T15:39:49.775 [Autodesk Desktop Service: 26172, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-04-12T15:39:49.791 [Autodesk Desktop Service: 26172, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-04-12T15:39:49.791 [Autodesk Desktop Service: 26172, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-04-12T15:39:49.791 [Autodesk Desktop Service: 26172, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  284 
+2025-04-12T15:39:49.791 [Autodesk Desktop Service: 26172, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-04-12T15:39:49.883 [Autodesk Desktop Service: 26172, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-12T15:39:49.905 [Autodesk Desktop Service: 26172, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-04-12T15:39:49.905 [Autodesk Desktop Service: 26172, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-04-12T15:39:49.905 [Autodesk Desktop Service: 26172, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-04-16T11:34:07.131 [Autodesk Desktop Service: 11596, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-04-16T11:34:07.132 [Autodesk Desktop Service: 11596, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-04-16T11:34:07.132 [Autodesk Desktop Service: 11596, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-04-16T11:34:07.132 [Autodesk Desktop Service: 11596, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-04-16T11:34:07.132 [Autodesk Desktop Service: 11596, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-04-16T11:34:07.132 [Autodesk Desktop Service: 11596, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-04-16T11:34:07.132 [Autodesk Desktop Service: 11596, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-04-16T11:34:07.132 [Autodesk Desktop Service: 11596, single] [AutodeskDesktopService INFO] ==================================================================
+2025-04-16T11:34:07.228 [Autodesk Desktop Service: 11596, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-16T11:34:07.476 [Autodesk Desktop Service: 11596, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-04-16T11:34:07.476 [Autodesk Desktop Service: 11596, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-04-16T11:34:07.476 [Autodesk Desktop Service: 11596, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-04-16T11:34:07.486 [Autodesk Desktop Service: 11596, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-04-16T11:34:07.498 [Autodesk Desktop Service: 11596, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-04-16T11:34:07.498 [Autodesk Desktop Service: 11596, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-04-16T11:34:07.498 [Autodesk Desktop Service: 11596, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  2151 
+2025-04-16T11:34:07.498 [Autodesk Desktop Service: 11596, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-04-16T11:34:07.565 [Autodesk Desktop Service: 11596, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-16T11:34:07.581 [Autodesk Desktop Service: 11596, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-04-16T11:34:07.581 [Autodesk Desktop Service: 11596, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-04-16T11:34:07.581 [Autodesk Desktop Service: 11596, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-04-27T13:45:31.593 [Autodesk Desktop Service: 9296, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-04-27T13:45:31.594 [Autodesk Desktop Service: 9296, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-04-27T13:45:31.594 [Autodesk Desktop Service: 9296, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-04-27T13:45:31.595 [Autodesk Desktop Service: 9296, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-04-27T13:45:31.595 [Autodesk Desktop Service: 9296, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-04-27T13:45:31.595 [Autodesk Desktop Service: 9296, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-04-27T13:45:31.595 [Autodesk Desktop Service: 9296, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-04-27T13:45:31.595 [Autodesk Desktop Service: 9296, single] [AutodeskDesktopService INFO] ==================================================================
+2025-04-27T13:45:31.809 [Autodesk Desktop Service: 9296, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-27T13:45:32.121 [Autodesk Desktop Service: 9296, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-04-27T13:45:32.121 [Autodesk Desktop Service: 9296, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-04-27T13:45:32.122 [Autodesk Desktop Service: 9296, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-04-27T13:45:32.126 [Autodesk Desktop Service: 9296, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-04-27T13:45:32.151 [Autodesk Desktop Service: 9296, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-04-27T13:45:32.151 [Autodesk Desktop Service: 9296, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-04-27T13:45:32.152 [Autodesk Desktop Service: 9296, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  5779 
+2025-04-27T13:45:32.152 [Autodesk Desktop Service: 9296, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-04-27T13:45:32.428 [Autodesk Desktop Service: 9296, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-04-27T13:45:32.466 [Autodesk Desktop Service: 9296, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-04-27T13:45:32.467 [Autodesk Desktop Service: 9296, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-04-27T13:45:32.467 [Autodesk Desktop Service: 9296, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-05-04T14:57:28.211 [Autodesk Desktop Service: 16636, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-05-04T14:57:28.212 [Autodesk Desktop Service: 16636, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-05-04T14:57:28.213 [Autodesk Desktop Service: 16636, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-05-04T14:57:28.213 [Autodesk Desktop Service: 16636, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-05-04T14:57:28.213 [Autodesk Desktop Service: 16636, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-05-04T14:57:28.213 [Autodesk Desktop Service: 16636, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-05-04T14:57:28.213 [Autodesk Desktop Service: 16636, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-05-04T14:57:28.213 [Autodesk Desktop Service: 16636, single] [AutodeskDesktopService INFO] ==================================================================
+2025-05-04T14:57:28.363 [Autodesk Desktop Service: 16636, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-05-04T14:57:28.693 [Autodesk Desktop Service: 16636, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-05-04T14:57:28.693 [Autodesk Desktop Service: 16636, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-05-04T14:57:28.693 [Autodesk Desktop Service: 16636, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-05-04T14:57:28.704 [Autodesk Desktop Service: 16636, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-05-04T14:57:28.723 [Autodesk Desktop Service: 16636, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-05-04T14:57:28.723 [Autodesk Desktop Service: 16636, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-05-04T14:57:28.723 [Autodesk Desktop Service: 16636, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  6047 
+2025-05-04T14:57:28.723 [Autodesk Desktop Service: 16636, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-05-04T14:57:28.837 [Autodesk Desktop Service: 16636, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-05-04T14:57:28.861 [Autodesk Desktop Service: 16636, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-05-04T14:57:28.861 [Autodesk Desktop Service: 16636, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-05-04T14:57:28.861 [Autodesk Desktop Service: 16636, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-05-15T06:20:04.873 [Autodesk Desktop Service: 2200, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-05-15T06:20:04.874 [Autodesk Desktop Service: 2200, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-05-15T06:20:04.874 [Autodesk Desktop Service: 2200, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-05-15T06:20:04.874 [Autodesk Desktop Service: 2200, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-05-15T06:20:04.874 [Autodesk Desktop Service: 2200, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-05-15T06:20:04.874 [Autodesk Desktop Service: 2200, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-05-15T06:20:04.874 [Autodesk Desktop Service: 2200, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-05-15T06:20:04.874 [Autodesk Desktop Service: 2200, single] [AutodeskDesktopService INFO] ==================================================================
+2025-05-15T06:20:04.984 [Autodesk Desktop Service: 2200, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-05-15T06:20:05.250 [Autodesk Desktop Service: 2200, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-05-15T06:20:05.250 [Autodesk Desktop Service: 2200, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-05-15T06:20:05.250 [Autodesk Desktop Service: 2200, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-05-15T06:20:05.259 [Autodesk Desktop Service: 2200, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-05-15T06:20:05.274 [Autodesk Desktop Service: 2200, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-05-15T06:20:05.274 [Autodesk Desktop Service: 2200, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-05-15T06:20:05.274 [Autodesk Desktop Service: 2200, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  6392 
+2025-05-15T06:20:05.275 [Autodesk Desktop Service: 2200, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-05-15T06:20:05.360 [Autodesk Desktop Service: 2200, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-05-15T06:20:05.377 [Autodesk Desktop Service: 2200, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-05-15T06:20:05.377 [Autodesk Desktop Service: 2200, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-05-15T06:20:05.377 [Autodesk Desktop Service: 2200, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-05-21T13:03:10.018 [Autodesk Desktop Service: 25232, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-05-21T13:03:10.019 [Autodesk Desktop Service: 25232, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-05-21T13:03:10.019 [Autodesk Desktop Service: 25232, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-05-21T13:03:10.019 [Autodesk Desktop Service: 25232, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-05-21T13:03:10.019 [Autodesk Desktop Service: 25232, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-05-21T13:03:10.019 [Autodesk Desktop Service: 25232, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-05-21T13:03:10.019 [Autodesk Desktop Service: 25232, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-05-21T13:03:10.019 [Autodesk Desktop Service: 25232, single] [AutodeskDesktopService INFO] ==================================================================
+2025-05-21T13:03:10.175 [Autodesk Desktop Service: 25232, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-05-21T13:03:10.519 [Autodesk Desktop Service: 25232, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-05-21T13:03:10.519 [Autodesk Desktop Service: 25232, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-05-21T13:03:10.519 [Autodesk Desktop Service: 25232, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-05-21T13:03:10.529 [Autodesk Desktop Service: 25232, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-05-21T13:03:10.545 [Autodesk Desktop Service: 25232, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-05-21T13:03:10.545 [Autodesk Desktop Service: 25232, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-05-21T13:03:10.545 [Autodesk Desktop Service: 25232, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  8775 
+2025-05-21T13:03:10.545 [Autodesk Desktop Service: 25232, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-05-21T13:03:10.635 [Autodesk Desktop Service: 25232, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-05-21T13:03:10.650 [Autodesk Desktop Service: 25232, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-05-21T13:03:10.650 [Autodesk Desktop Service: 25232, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-05-21T13:03:10.650 [Autodesk Desktop Service: 25232, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-05-23T00:27:29.142 [Autodesk Desktop Service: 28412, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-05-23T00:27:29.143 [Autodesk Desktop Service: 28412, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-05-23T00:27:29.143 [Autodesk Desktop Service: 28412, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-05-23T00:27:29.144 [Autodesk Desktop Service: 28412, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-05-23T00:27:29.144 [Autodesk Desktop Service: 28412, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-05-23T00:27:29.144 [Autodesk Desktop Service: 28412, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-05-23T00:27:29.144 [Autodesk Desktop Service: 28412, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-05-23T00:27:29.144 [Autodesk Desktop Service: 28412, single] [AutodeskDesktopService INFO] ==================================================================
+2025-05-23T00:27:29.300 [Autodesk Desktop Service: 28412, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-05-23T00:27:29.760 [Autodesk Desktop Service: 28412, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-05-23T00:27:29.760 [Autodesk Desktop Service: 28412, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-05-23T00:27:29.762 [Autodesk Desktop Service: 28412, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-05-23T00:27:29.774 [Autodesk Desktop Service: 28412, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-05-23T00:27:29.793 [Autodesk Desktop Service: 28412, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-05-23T00:27:29.793 [Autodesk Desktop Service: 28412, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-05-23T00:27:29.794 [Autodesk Desktop Service: 28412, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  9018 
+2025-05-23T00:27:29.794 [Autodesk Desktop Service: 28412, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-05-23T00:27:30.051 [Autodesk Desktop Service: 28412, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-05-23T00:27:30.091 [Autodesk Desktop Service: 28412, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-05-23T00:27:30.091 [Autodesk Desktop Service: 28412, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-05-23T00:27:30.092 [Autodesk Desktop Service: 28412, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-05-30T15:16:51.797 [Autodesk Desktop Service: 8280, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-05-30T15:16:51.798 [Autodesk Desktop Service: 8280, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-05-30T15:16:51.798 [Autodesk Desktop Service: 8280, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-05-30T15:16:51.798 [Autodesk Desktop Service: 8280, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-05-30T15:16:51.798 [Autodesk Desktop Service: 8280, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-05-30T15:16:51.798 [Autodesk Desktop Service: 8280, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-05-30T15:16:51.798 [Autodesk Desktop Service: 8280, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-05-30T15:16:51.799 [Autodesk Desktop Service: 8280, single] [AutodeskDesktopService INFO] ==================================================================
+2025-05-30T15:16:51.902 [Autodesk Desktop Service: 8280, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-05-30T15:16:52.149 [Autodesk Desktop Service: 8280, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-05-30T15:16:52.149 [Autodesk Desktop Service: 8280, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-05-30T15:16:52.150 [Autodesk Desktop Service: 8280, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-05-30T15:16:52.161 [Autodesk Desktop Service: 8280, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-05-30T15:16:52.181 [Autodesk Desktop Service: 8280, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-05-30T15:16:52.181 [Autodesk Desktop Service: 8280, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-05-30T15:16:52.181 [Autodesk Desktop Service: 8280, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  5614 
+2025-05-30T15:16:52.181 [Autodesk Desktop Service: 8280, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-05-30T15:16:52.300 [Autodesk Desktop Service: 8280, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-05-30T15:16:52.320 [Autodesk Desktop Service: 8280, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-05-30T15:16:52.320 [Autodesk Desktop Service: 8280, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-05-30T15:16:52.320 [Autodesk Desktop Service: 8280, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 
+2025-05-31T11:34:12.538 [Autodesk Desktop Service: 19372, single] [AutodeskDesktopService INFO] ======================== Start AutodeskDesktopService ========================
+2025-05-31T11:34:12.539 [Autodesk Desktop Service: 19372, single] [AutodeskDesktopService INFO] Version : 2.13.0.15
+2025-05-31T11:34:12.540 [Autodesk Desktop Service: 19372, single] [AutodeskDesktopService INFO] OS-Name : Windows
+2025-05-31T11:34:12.540 [Autodesk Desktop Service: 19372, single] [AutodeskDesktopService INFO] OS-Version : 10.0.26100
+2025-05-31T11:34:12.540 [Autodesk Desktop Service: 19372, single] [AutodeskDesktopService INFO] OS-Locale : en-PH
+2025-05-31T11:34:12.540 [Autodesk Desktop Service: 19372, single] [AutodeskDesktopService INFO] Running-Mode : user
+2025-05-31T11:34:12.540 [Autodesk Desktop Service: 19372, single] [AutodeskDesktopService INFO] Build-Mode : Release
+2025-05-31T11:34:12.540 [Autodesk Desktop Service: 19372, single] [AutodeskDesktopService INFO] ==================================================================
+2025-05-31T11:34:12.689 [Autodesk Desktop Service: 19372, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-05-31T11:34:13.052 [Autodesk Desktop Service: 19372, single] [AutodeskDesktopService DEBUG] [ Autodesk::DDA::CERWrapperImpl::Unmute ]  CERWrapperImpl::Unmute 
+2025-05-31T11:34:13.052 [Autodesk Desktop Service: 19372, single] [AutodeskDesktopService INFO] [ InitCER ]   CER initialized 
+2025-05-31T11:34:13.053 [Autodesk Desktop Service: 19372, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing ODIS Agent Handler 
+2025-05-31T11:34:13.063 [Autodesk Desktop Service: 19372, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb created successfully 
+2025-05-31T11:34:13.084 [Autodesk Desktop Service: 19372, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   [ CommonLMDB::Init ] Initialized Successfully 
+2025-05-31T11:34:13.085 [Autodesk Desktop Service: 19372, single] [AutodeskDesktopService TRACE] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb::<lambda_565df9c83c5d4ea50c5eded2696092d5>::operator () ]   SharedLMDBCache::Init Success 
+2025-05-31T11:34:13.085 [Autodesk Desktop Service: 19372, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::CreateDb ]   ProcessLaunchDb initialization status :  0 Db ID :  4759 
+2025-05-31T11:34:13.085 [Autodesk Desktop Service: 19372, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::ODISAgentHandler::ODISAgentHandlerImpl::Init ]   Successfuly initialized ProductLaunchDB 
+2025-05-31T11:34:13.197 [Autodesk Desktop Service: 19372, single] [AutodeskDesktopService WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdUPIHarvester.dll ] Subject:[ Autodesk, Inc ] Success 
+2025-05-31T11:34:13.216 [Autodesk Desktop Service: 19372, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::UPIHarvesterLibrary::LoadLibraries ]   UPIHarvester library successfully loaded 
+2025-05-31T11:34:13.216 [Autodesk Desktop Service: 19372, single] [AutodeskDesktopService DEBUG] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   Initializing Desktop Service Management Handler 
+2025-05-31T11:34:13.216 [Autodesk Desktop Service: 19372, single] [AutodeskDesktopService INFO] [ Autodesk::DAGENT::CoreApp::CoreAppImpl::Init ]   All handlers are successfully initialized 

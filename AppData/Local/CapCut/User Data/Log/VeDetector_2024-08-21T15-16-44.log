@@ -1,0 +1,858 @@
+Local Date: 2024/08/21 Local Time: 15:16:44
+Build info: Apr 12 2024 22:00:15 ?
+
+INFO      : (15:16:44:399 |00000) 15592      COMMON     (ve_i18n_qt.cpp:97,QtI18n::init) [I18n] i18n locate_dir: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po
+INFO      : (15:16:44:399 |00000) 15592      COMMON     (ve_i18n_mgr.cpp:51,I18n::LanguageMgr::setLocalLanCode) [I18n] set Local lan code: en
+INFO      : (15:16:44:399 |00000) 15592      COMMON     (ve_i18n_qt.cpp:121,QtI18n::set_language) [I18n] info: en
+INFO      : (15:16:44:399 |00000) 15592      COMMON     (ve_i18n_qt.cpp:60,i18n_logger) [I18n] info: set the same lan
+WARNING   : (15:16:44:403 |00003) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:17: warning: unknown Plural-Forms given: 
+
+WARNING   : (15:16:44:405 |00002) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:1432: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:405 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:1437: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:405 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:1442: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:405 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:1447: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:405 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:1452: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:405 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:1703: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:405 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:1711: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:406 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:2331: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:408 |00002) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:3795: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:410 |00002) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:4831: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:410 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:5010: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:411 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:5675: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:412 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:6828: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:412 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:6878: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:413 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:7168: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:413 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:7197: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:413 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:7259: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:413 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:7507: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:413 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:7614: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:413 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:7619: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:413 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:7642: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:413 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:7656: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:414 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:8107: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:415 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:8456: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:415 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:8545: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:415 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:8595: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:415 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:8792: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:415 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:8809: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:417 |00002) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:10408: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:418 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:11315: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:418 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:11347: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:418 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:11580: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:418 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:11597: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:418 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:11602: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:419 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:11911: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:419 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:11967: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:421 |00002) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:12898: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:421 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:12948: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:421 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:12953: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:421 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:12958: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:421 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:12963: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:421 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:12968: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:421 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:12973: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:421 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:12978: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:421 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:12983: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:421 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:12988: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:422 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:13410: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:422 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:13424: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:422 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:13444: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:423 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:14314: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:424 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:14747: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:424 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:14752: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:424 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:14757: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:424 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:14801: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:424 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:14806: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:424 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:15489: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:425 |00002) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:16024: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:425 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:16029: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:426 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:16813: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:426 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:16827: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:426 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:16868: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:426 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:16885: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:426 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:16890: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:426 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:16973: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:426 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:17116: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:426 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:17139: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:426 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:17156: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:426 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:17173: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:430 |00004) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:19310: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:430 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:19315: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:430 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:19970: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:430 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:19975: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:430 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:19980: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:431 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:20027: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:431 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:20032: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:431 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:20316: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:432 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:21343: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:433 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:22248: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:434 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:23249: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:434 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:23257: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:434 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:23271: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:434 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:23285: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:435 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:23464: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:435 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:23481: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:435 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:23565: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:435 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:23627: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:435 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:23698: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:435 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:23715: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:435 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:23801: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:436 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:24010: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:436 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:24315: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:436 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:24362: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:436 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:24376: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:436 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:24381: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:437 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:24440: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:437 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:24571: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:438 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:24807: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:438 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:24902: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:438 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:25066: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:440 |00002) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:25089: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:441 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:25436: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:441 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:25441: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:441 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:25560: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:441 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:25586: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:441 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:25591: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:441 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:25632: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:442 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:25706: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:442 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:25726: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:442 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:25737: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:442 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:25748: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:443 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:26118: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:443 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:26129: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:445 |00002) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:26758: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:445 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:26763: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:445 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:26771: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:445 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:26776: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:445 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:26838: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:445 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:26975: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:446 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:27404: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:446 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:27412: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:447 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:27669: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:447 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:27899: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:447 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:27919: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:448 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:28389: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:448 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:28394: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:448 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:28399: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:448 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:28404: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:449 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:28418: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:449 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:28426: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:449 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:28431: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:452 |00003) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:29824: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:452 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:29829: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:452 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:29834: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:452 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:29866: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:452 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:29871: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:452 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:29924: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:452 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:29968: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:452 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:29976: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:453 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:30104: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:453 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:30109: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:453 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:30114: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:455 |00002) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:31050: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:456 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:31693: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:457 |00001) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:31827: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:457 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:31832: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:459 |00002) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:32353: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:459 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:32478: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:459 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:32525: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+WARNING   : (15:16:44:459 |00000) 15592      COMMON     (ve_i18n_qt.cpp:62,i18n_logger) [I18n] warning: C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/Resources/po/en.po:32601: warning: msgstr[N] seen, but no Plural-Forms given: 
+
+INFO      : (15:16:45:581 |01122) 15592      COMMON     (settings_adapter.cpp:246,settings::initLocalSettingsCache) mojo service settings initLocalSettingsCache ######
+INFO      : (15:16:45:582 |00001) 15592      COMMON     (device_register_impl.cpp:306,device_register::DeviceRegisterImpl::loadLocation) [Location] load (region: PH, subdivision_id: , cache: )
+INFO      : (15:16:45:591 |00009) 15592      COMMON     (sscronet_engine.cpp:305,SscronetEngine::init) SETTINGS_DIGITAL_REGISTRY not match
+INFO      : (15:16:46:530 |00939) 15592      COMMON     (settings_adapter.cpp:256,settings::initAdapterSettings) mojo service settings initAdapterSettings ######
+INFO      : (15:16:46:530 |00000) 15592      COMMON     (detectorConfig.cpp:78,DetectorConfig::registerSettingsCallback) request settings
+ERROR     : (15:16:46:531 |00001) 15592      SETTINGS   cache json parse json but json string is empty
+ERROR     : (15:16:46:531 |00000) 15592      SETTINGS   cache json string set string but json string is empty
+ERROR     : (15:16:46:531 |00000) 15592      SETTINGS   cache json parse json but json string is empty
+INFO      : (15:16:46:531 |00000) 15592      COMMON     (detectorConfig.cpp:30,DetectorConfig::InitVEConfig) use new host = 0
+INFO      : (15:16:46:531 |00000) 15592      COMMON     (settings_adapter.cpp:315,settings::startAdapterSettings) mojo service settings startAdapterSettings ######
+INFO      : (15:16:46:531 |00000) 15592      COMMON     (settings_adapter.cpp:291,settings::startSettingsLocal) mojo service settings startSettingsLocal ######
+INFO      : (15:16:46:531 |00000) 23536      SETTINGS   init settings by once
+INFO      : (15:16:46:532 |00001) 23536      COMMON     (protocol_info_controller.cpp:56,ProtocalInfoController::regionForProtocal) store region is empty, going to use region: PH
+INFO      : (15:16:46:533 |00001) 23536      SETTINGS   init settings by once andy begin request
+INFO      : (15:16:46:533 |00000) 23536      SETTINGS   start request
+INFO      : (15:16:46:533 |00000) 13744      SETTINGS   request settings begin
+ERROR     : (15:16:46:533 |00000) 13744      SETTINGS   device not ready, request delay 5s
+INFO      : (15:16:47:058 |00525) 15592      COMMON     (detectorcore.cpp:175,VEDetectorCore::reportLaunch) enter reportLaunch
+INFO      : (15:16:47:058 |00000) 15592      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:16:47:062 |00004) 15592      COMMON     (updateDriver.cpp:1401,UpdateDriver::getMainMonitorDeviceID) deviceID:PCI\VEN_8086&DEV_9BC4&SUBSYS_3FBD17AA&REV_05
+INFO      : (15:16:47:063 |00001) 15592      COMMON     (updateDriver.cpp:1249,UpdateDriver::generateGraphcisCardInfo) SetupDiEnumDeviceInfo deviceIndex=1
+INFO      : (15:16:47:063 |00000) 15592      COMMON     (updateDriver.cpp:1351,UpdateDriver::CM_Get_DevNode_Property_Filetime) DriverDate : 2022/8/2
+INFO      : (15:16:47:063 |00000) 15592      COMMON     (updateDriver.cpp:1330,UpdateDriver::CM_Get_DevNode_Property_String) DriverVersion : 31.0.15.1700
+INFO      : (15:16:47:063 |00000) 15592      COMMON     (updateDriver.cpp:1330,UpdateDriver::CM_Get_DevNode_Property_String) DriverDesc : NVIDIA GeForce GTX 1650 Ti
+INFO      : (15:16:47:063 |00000) 15592      COMMON     (updateDriver.cpp:1330,UpdateDriver::CM_Get_DevNode_Property_String) DriverProvider : NVIDIA
+INFO      : (15:16:47:063 |00000) 15592      COMMON     (updateDriver.cpp:1249,UpdateDriver::generateGraphcisCardInfo) SetupDiEnumDeviceInfo deviceIndex=2
+INFO      : (15:16:47:063 |00000) 15592      COMMON     (updateDriver.cpp:1351,UpdateDriver::CM_Get_DevNode_Property_Filetime) DriverDate : 2021/6/1
+INFO      : (15:16:47:063 |00000) 15592      COMMON     (updateDriver.cpp:1330,UpdateDriver::CM_Get_DevNode_Property_String) DriverVersion : 27.20.100.9664
+INFO      : (15:16:47:063 |00000) 15592      COMMON     (updateDriver.cpp:1330,UpdateDriver::CM_Get_DevNode_Property_String) DriverDesc : Intel(R) UHD Graphics
+INFO      : (15:16:47:063 |00000) 15592      COMMON     (updateDriver.cpp:1330,UpdateDriver::CM_Get_DevNode_Property_String) DriverProvider : Intel Corporation
+INFO      : (15:16:47:065 |00002) 15592      COMMON     (updateDriver.cpp:1312,UpdateDriver::generateGraphcisCardInfo) duration:6
+INFO      : (15:16:47:065 |00000) 15592      COMMON     (updateDriver.cpp:1314,UpdateDriver::generateGraphcisCardInfo) leave
+ERROR     : (15:16:47:090 |00026) 15592      SETTINGS   cache json parse json but json string is empty
+ERROR     : (15:16:47:090 |00000) 15592      SETTINGS   cache json string set string but json string is empty
+ERROR     : (15:16:47:090 |00000) 15592      SETTINGS   cache json parse json but json string is empty
+ERROR     : (15:16:47:090 |00000) 15592      SETTINGS   cache json parse json but json string is empty
+ERROR     : (15:16:47:090 |00000) 15592      SETTINGS   cache json string set string but json string is empty
+ERROR     : (15:16:47:090 |00000) 15592      SETTINGS   cache json parse json but json string is empty
+ERROR     : (15:16:47:090 |00000) 15592      SETTINGS   cache json parse json but json string is empty
+ERROR     : (15:16:47:090 |00000) 15592      SETTINGS   cache json string set string but json string is empty
+ERROR     : (15:16:47:090 |00000) 15592      SETTINGS   cache json parse json but json string is empty
+ERROR     : (15:16:47:090 |00000) 15592      SETTINGS   cache json parse json but json string is empty
+ERROR     : (15:16:47:090 |00000) 15592      SETTINGS   cache json string set string but json string is empty
+ERROR     : (15:16:47:090 |00000) 15592      SETTINGS   cache json parse json but json string is empty
+ERROR     : (15:16:47:794 |00703) 15592      SETTINGS   cache json parse json but json string is empty
+ERROR     : (15:16:47:794 |00000) 15592      SETTINGS   cache json string set string but json string is empty
+ERROR     : (15:16:47:794 |00000) 15592      SETTINGS   cache json parse json but json string is empty
+ERROR     : (15:16:47:965 |00172) 15592      COMMON     (DeviceSettings.cpp:640,DeviceSettings::responseToInitResult::<lambda_9ea8a2a47a067cf5bbeae950c5cf2930>::operator ()) device register result = true errInfo = 
+INFO      : (15:16:47:965 |00000) 15592      COMMON     (DeviceSettings.cpp:605,DeviceSettings::setDidIid) did:7405483929423726081, iid:7405487946046179089
+INFO      : (15:16:47:967 |00002) 15592      COMMON     (device_register_impl.cpp:453,device_register::DeviceRegisterImpl::requestOdinFromServer) [odin] request
+ERROR     : (15:16:47:968 |00001) 15592      SETTINGS   cache json parse json but json string is empty
+ERROR     : (15:16:47:968 |00000) 15592      SETTINGS   cache json string set string but json string is empty
+ERROR     : (15:16:47:968 |00000) 15592      SETTINGS   cache json parse json but json string is empty
+INFO      : (15:16:48:612 |00643) 18588      COMMON     (device_register_impl.cpp:506,device_register::DeviceRegisterImpl::requestOdinFromServer::<lambda_fb66bd9f0cc1c54f830c75e7c5911825>::operator ()) [odin] request.success (odin_id: 7405488097008436240, user_type: 12, user_is_auth: 0  log_id: 2024082107164845FEFE801489E3C98AB5)
+INFO      : (15:16:51:542 |02930) 13744      SETTINGS   request settings begin
+INFO      : (15:16:51:542 |00000) 13744      COMMON     (protocol_info_controller.cpp:56,ProtocalInfoController::regionForProtocal) store region is empty, going to use region: PH
+ERROR     : (15:16:51:543 |00001) 13744      SETTINGS   cache json parse json but json string is empty
+ERROR     : (15:16:51:543 |00000) 13744      SETTINGS   cache json string set string but json string is empty
+ERROR     : (15:16:51:543 |00000) 13744      SETTINGS   cache json parse json but json string is empty
+ERROR     : (15:16:51:553 |00010) 13744      SETTINGS   cache json parse json but json string is empty
+ERROR     : (15:16:51:553 |00000) 13744      SETTINGS   cache json string set string but json string is empty
+ERROR     : (15:16:51:553 |00000) 13744      SETTINGS   cache json parse json but json string is empty
+ERROR     : (15:16:51:562 |00009) 15592      SETTINGS   cache json parse json but json string is empty
+ERROR     : (15:16:51:562 |00000) 15592      SETTINGS   cache json string set string but json string is empty
+ERROR     : (15:16:51:562 |00000) 15592      SETTINGS   cache json parse json but json string is empty
+INFO      : (15:16:52:042 |00481) 13744      SETTINGS   request settings success
+INFO      : (15:16:52:042 |00000) 13744      SETTINGS   handle success
+INFO      : (15:16:52:050 |00008) 13744      SETTINGS   1.mark dirty & update cache json string
+INFO      : (15:16:52:054 |00004) 13744      SETTINGS   2,update cache json string success & update cache json
+INFO      : (15:16:52:067 |00012) 13744      SETTINGS   3.update cache json file
+INFO      : (15:16:52:074 |00007) 15592      COMMON     (detectorclientwidget.cpp:522,VEDetectorClientWidget::onUpdateSetting) enter onUpdateSetting success:1
+INFO      : (15:16:52:074 |00000) 15592      COMMON     (VEDetectorSettings.cpp:283,VEDetectorSettings::GetEnvDetectorSwitch) check env detector switch : 1
+INFO      : (15:16:52:074 |00000) 15592      COMMON     (VEDetectorSettings.cpp:109,VEDetectorSettings::GpuBugListSwitch) gpu_bug_list_switch : 1
+INFO      : (15:16:52:074 |00000) 15592      COMMON     (VEDetectorSettings.cpp:91,VEDetectorSettings::GetTosDomain) cur domain:capcutpc-packages-us
+INFO      : (15:16:52:074 |00000) 15592      COMMON     (gpuBugListMgr.cpp:25,GpuBugListMgr::Init) gpu_bug_list_config_url_:https://lf16-capcut.faceueditorv.com/obj/capcutpc-packages-sg/driver/gpu_driver_bug_list.json
+INFO      : (15:16:52:075 |00002) 15592      COMMON     (gpuBugListMgr.cpp:75,GpuBugListMgr::ReqConfigFile_) download gpu_driver_bug_list start url:https://lf16-capcut.faceueditorv.com/obj/capcutpc-packages-sg/driver/gpu_driver_bug_list.json path:C:/Users/Client/AppData/Local/CapCut/User Data/Download/gpu_driver_bug_list.json
+INFO      : (15:16:52:076 |00000) 15592      COMMON     (updateDriver.cpp:851,UpdateDriver::SetDriverDateLimit) SetDriverDataLimit type:0 date:2019-1-1
+INFO      : (15:16:52:076 |00000) 15592      COMMON     (updateDriver.cpp:851,UpdateDriver::SetDriverDateLimit) SetDriverDataLimit type:1 date:2019-1-1
+INFO      : (15:16:52:076 |00000) 15592      COMMON     (updateDriver.cpp:851,UpdateDriver::SetDriverDateLimit) SetDriverDataLimit type:2 date:2019-1-1
+INFO      : (15:16:52:076 |00000) 15592      COMMON     (updateDriver.cpp:851,UpdateDriver::SetDriverDateLimit) SetDriverDataLimit type:3 date:2019-1-1
+INFO      : (15:16:52:076 |00000) 15592      COMMON     (updateDriver.cpp:851,UpdateDriver::SetDriverDateLimit) SetDriverDataLimit type:4 date:2016-1-1
+INFO      : (15:16:52:076 |00000) 15592      COMMON     (detector.cpp:1231,DetectorManager::CheckAll) checkall enter
+INFO      : (15:16:52:076 |00000) 15592      COMMON     (detectorcore.cpp:460,VEDetectorCore::getVERenderGpuInfo) dll path:C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/ttvideoeditor.dll
+INFO      : (15:16:52:078 |00002) 13744      SETTINGS   request next by success, before success_delay_time_ = 3600000
+INFO      : (15:16:52:078 |00000) 13744      SETTINGS   request next by success, delay_next_request_task_id_ = 4
+INFO      : (15:16:52:631 |00553) 15592      COMMON     (detectorcore.cpp:504,VEDetectorCore::getVERenderGpuInfo) duration:554
+INFO      : (15:16:52:631 |00000) 15592      COMMON     (detectorcore.cpp:520,VEDetectorCore::getNeedUpdateDriverGpuInfo) getVERenderGpuInfo ve_vendorID:10DE ve_deviceID:1F95
+INFO      : (15:16:52:631 |00000) 15592      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:16:52:631 |00000) 15592      COMMON     (updateDriver.cpp:1054,UpdateDriver::needUpdateGraphicsCardDriver) vendorID:10DE vendorID:1F95 needLimitDriverDate:1
+INFO      : (15:16:52:631 |00000) 15592      COMMON     (updateDriver.cpp:1065,UpdateDriver::needUpdateGraphicsCardDriver) installed driver
+INFO      : (15:16:52:631 |00000) 15592      COMMON     (updateDriver.cpp:1074,UpdateDriver::needUpdateGraphicsCardDriver) current driver vendorID:10DE deviceID:1F95 2022-8-2
+INFO      : (15:16:52:631 |00000) 15592      COMMON     (generate_notebook_win.h:191,em::IsNotebookByPower) power.BatteryFlag : 1
+INFO      : (15:16:52:632 |00001) 15592      COMMON     (updateDriver.cpp:1518,UpdateDriver::getDeviceInfo) vendorID:4318 deviceID:8085
+INFO      : (15:16:52:632 |00000) 15592      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:16:52:632 |00000) 15592      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:10DE strDeviceID:1F95 curVendorID:4318 curDeviceID:8085
+INFO      : (15:16:52:632 |00000) 15592      COMMON     (updateDriver.cpp:2057,UpdateDriver::GetWhiteListDriverConfig) os:10.0.22631 notebook:1 driverType:dch drivername:NVIDIA GeForce GTX 1650 Ti strDriverVersion:31.0.15.1700 vendorName:nvidia vendorID:10DE deviceID:1F95
+INFO      : (15:16:52:639 |00007) 15592      COMMON     (updateDriver.cpp:1096,UpdateDriver::needUpdateGraphicsCardDriver) index:1 isPrimary:0 curDriverIndex:1 vecDrivers:1 vendorID:10DE deviceID:1F95 vendorID:10DE deviceID:1F95
+INFO      : (15:16:52:639 |00000) 15592      COMMON     (updateDriver.cpp:1105,UpdateDriver::needUpdateGraphicsCardDriver) limitDate 2019:1:1 curDate 2022:8:2
+INFO      : (15:16:52:639 |00000) 15592      COMMON     (updateDriver.cpp:1108,UpdateDriver::needUpdateGraphicsCardDriver) current is not old driver 2022-8-2
+INFO      : (15:16:52:639 |00000) 15592      COMMON     (updateDriver.cpp:1115,UpdateDriver::needUpdateGraphicsCardDriver) needQueryConfigList:0
+INFO      : (15:16:52:639 |00000) 15592      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:16:52:639 |00000) 15592      COMMON     (updateDriver.cpp:932,UpdateDriver::GetDiscreteCardVendorList) str_vendor_list 1002;10DE;1ED5
+INFO      : (15:16:52:639 |00000) 15592      COMMON     (updateDriver.cpp:887,UpdateDriver::GetGraphicsCardType) in discrete_vendor_list vendorID 10DE
+INFO      : (15:16:52:639 |00000) 15592      COMMON     (detectorcore.cpp:533,VEDetectorCore::getNeedUpdateDriverGpuInfo) hasIndependentGraphicsCard temp_vendorID:10DE temp_deviceID:1F95
+INFO      : (15:16:52:639 |00000) 15592      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:16:52:639 |00000) 15592      COMMON     (updateDriver.cpp:1054,UpdateDriver::needUpdateGraphicsCardDriver) vendorID:10DE vendorID:1F95 needLimitDriverDate:1
+INFO      : (15:16:52:639 |00000) 15592      COMMON     (updateDriver.cpp:1065,UpdateDriver::needUpdateGraphicsCardDriver) installed driver
+INFO      : (15:16:52:639 |00000) 15592      COMMON     (updateDriver.cpp:1074,UpdateDriver::needUpdateGraphicsCardDriver) current driver vendorID:10DE deviceID:1F95 2022-8-2
+INFO      : (15:16:52:639 |00000) 15592      COMMON     (generate_notebook_win.h:191,em::IsNotebookByPower) power.BatteryFlag : 1
+INFO      : (15:16:52:639 |00000) 15592      COMMON     (updateDriver.cpp:1518,UpdateDriver::getDeviceInfo) vendorID:4318 deviceID:8085
+INFO      : (15:16:52:639 |00000) 15592      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:16:52:639 |00000) 15592      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:10DE strDeviceID:1F95 curVendorID:4318 curDeviceID:8085
+INFO      : (15:16:52:639 |00000) 15592      COMMON     (updateDriver.cpp:2057,UpdateDriver::GetWhiteListDriverConfig) os:10.0.22631 notebook:1 driverType:dch drivername:NVIDIA GeForce GTX 1650 Ti strDriverVersion:31.0.15.1700 vendorName:nvidia vendorID:10DE deviceID:1F95
+INFO      : (15:16:52:643 |00004) 15592      COMMON     (updateDriver.cpp:1096,UpdateDriver::needUpdateGraphicsCardDriver) index:1 isPrimary:0 curDriverIndex:1 vecDrivers:1 vendorID:10DE deviceID:1F95 vendorID:10DE deviceID:1F95
+INFO      : (15:16:52:643 |00000) 15592      COMMON     (updateDriver.cpp:1105,UpdateDriver::needUpdateGraphicsCardDriver) limitDate 2019:1:1 curDate 2022:8:2
+INFO      : (15:16:52:643 |00000) 15592      COMMON     (updateDriver.cpp:1108,UpdateDriver::needUpdateGraphicsCardDriver) current is not old driver 2022-8-2
+INFO      : (15:16:52:643 |00000) 15592      COMMON     (updateDriver.cpp:1115,UpdateDriver::needUpdateGraphicsCardDriver) needQueryConfigList:0
+INFO      : (15:16:52:643 |00000) 15592      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:16:52:643 |00000) 15592      COMMON     (updateDriver.cpp:932,UpdateDriver::GetDiscreteCardVendorList) str_vendor_list 1002;10DE;1ED5
+INFO      : (15:16:52:643 |00000) 15592      COMMON     (updateDriver.cpp:887,UpdateDriver::GetGraphicsCardType) in discrete_vendor_list vendorID 10DE
+INFO      : (15:16:52:643 |00000) 15592      COMMON     (updateDriver.cpp:932,UpdateDriver::GetDiscreteCardVendorList) str_vendor_list 1002;10DE;1ED5
+INFO      : (15:16:52:643 |00000) 15592      COMMON     (updateDriver.cpp:894,UpdateDriver::GetGraphicsCardType) key:8086_9bc4 value:
+INFO      : (15:16:52:643 |00000) 15592      COMMON     (updateDriver.cpp:399,UpdateDriver::getAllIntelGraphicsDeviceInfo) getAllIntelGraphicsDeviceInfo enter
+INFO      : (15:16:52:643 |00000) 15592      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:16:52:643 |00000) 15592      COMMON     (updateDriver.cpp:405,UpdateDriver::getAllIntelGraphicsDeviceInfo) getAllIntelGraphicsDeviceInfo vendor_id:8086 device_id:9BC4
+INFO      : (15:16:52:643 |00000) 15592      COMMON     (updateDriver.cpp:926,UpdateDriver::GetGraphicsCardType) vendor_id:8086 device_id:9BC4 card_type:0
+INFO      : (15:16:52:643 |00000) 15592      COMMON     (detectorcore.cpp:546,VEDetectorCore::getNeedUpdateDriverGpuInfo) hasIntegrateGraphicsCard temp_vendorID:8086 temp_deviceID:9BC4
+INFO      : (15:16:52:643 |00000) 15592      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:16:52:643 |00000) 15592      COMMON     (updateDriver.cpp:1054,UpdateDriver::needUpdateGraphicsCardDriver) vendorID:8086 vendorID:9BC4 needLimitDriverDate:1
+INFO      : (15:16:52:643 |00000) 15592      COMMON     (updateDriver.cpp:1065,UpdateDriver::needUpdateGraphicsCardDriver) installed driver
+INFO      : (15:16:52:643 |00000) 15592      COMMON     (updateDriver.cpp:1074,UpdateDriver::needUpdateGraphicsCardDriver) current driver vendorID:8086 deviceID:9BC4 2021-6-1
+INFO      : (15:16:52:643 |00000) 15592      COMMON     (generate_notebook_win.h:191,em::IsNotebookByPower) power.BatteryFlag : 1
+INFO      : (15:16:52:643 |00000) 15592      COMMON     (updateDriver.cpp:1518,UpdateDriver::getDeviceInfo) vendorID:32902 deviceID:39876
+INFO      : (15:16:52:643 |00000) 15592      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:16:52:643 |00000) 15592      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:10DE strDeviceID:1F95 curVendorID:4318 curDeviceID:8085
+INFO      : (15:16:52:643 |00000) 15592      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:8086 strDeviceID:9BC4 curVendorID:32902 curDeviceID:39876
+INFO      : (15:16:52:643 |00000) 15592      COMMON     (updateDriver.cpp:2057,UpdateDriver::GetWhiteListDriverConfig) os:10.0.22631 notebook:1 driverType:unknown drivername:Intel(R) UHD Graphics strDriverVersion:27.20.100.9664 vendorName:intel vendorID:8086 deviceID:9BC4
+INFO      : (15:16:52:647 |00004) 15592      COMMON     (updateDriver.cpp:1096,UpdateDriver::needUpdateGraphicsCardDriver) index:1 isPrimary:0 curDriverIndex:1 vecDrivers:1 vendorID:10DE deviceID:1F95 vendorID:8086 deviceID:9BC4
+INFO      : (15:16:52:647 |00000) 15592      COMMON     (updateDriver.cpp:1096,UpdateDriver::needUpdateGraphicsCardDriver) index:2 isPrimary:1 curDriverIndex:1 vecDrivers:1 vendorID:8086 deviceID:9BC4 vendorID:8086 deviceID:9BC4
+INFO      : (15:16:52:647 |00000) 15592      COMMON     (updateDriver.cpp:1105,UpdateDriver::needUpdateGraphicsCardDriver) limitDate 2019:1:1 curDate 2021:6:1
+INFO      : (15:16:52:647 |00000) 15592      COMMON     (updateDriver.cpp:1108,UpdateDriver::needUpdateGraphicsCardDriver) current is not old driver 2021-6-1
+INFO      : (15:16:52:647 |00000) 15592      COMMON     (updateDriver.cpp:1115,UpdateDriver::needUpdateGraphicsCardDriver) needQueryConfigList:0
+INFO      : (15:16:52:647 |00000) 15592      COMMON     (detectorcore.cpp:203,VEDetectorCore::reportPageExposure) enter page_name:loading
+INFO      : (15:16:52:647 |00000) 15592      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:16:53:112 |00465) 15592      COMMON     (detector.cpp:1444,DetectorManager::CheckNext) cur_detector type:10
+INFO      : (15:16:53:112 |00000) 15592      COMMON     (FileLoader.cpp:242,FileLoader::onFetchResourceFinish) FetchResourceFinish, m_statusCode = 200
+INFO      : (15:16:53:115 |00003) 21792      COMMON     (detector.cpp:245,DetectorBase::checkInternal) type:10
+INFO      : (15:16:53:116 |00001) 15592      COMMON     (gpuBugListMgr.cpp:58,GpuBugListMgr::ReqConfigFile_::<lambda_4e86c6ba04f2b18220ca1d3d93268234>::operator ()) download finish
+INFO      : (15:16:54:130 |01015) 21792      COMMON     (VEDetectorSettings.cpp:212,VEDetectorSettings::GetIntelDiscreteCardSwitch) check intel discrete switch : 1
+INFO      : (15:16:54:130 |00000) 21792      COMMON     (updateDriver.cpp:399,UpdateDriver::getAllIntelGraphicsDeviceInfo) getAllIntelGraphicsDeviceInfo enter
+INFO      : (15:16:54:130 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:16:54:130 |00000) 21792      COMMON     (updateDriver.cpp:405,UpdateDriver::getAllIntelGraphicsDeviceInfo) getAllIntelGraphicsDeviceInfo vendor_id:8086 device_id:9BC4
+INFO      : (15:16:54:139 |00009) 21792      COMMON     (process_helper.h:79,process_helper::createNewProcess) ShellExecuteEx exe_path:C:\Users\Client\AppData\Local\CapCut\Apps\4.3.0.1694\VEDetector.exe param:-check_intel_discrete_card 9BC4
+INFO      : (15:16:54:365 |00225) 21792      COMMON     (process_helper.h:82,process_helper::createNewProcess) ShellExecuteEx success
+INFO      : (15:16:54:365 |00000) 21792      COMMON     (process_helper.h:86,process_helper::createNewProcess) hProcess is valid
+INFO      : (15:16:54:454 |00089) 21792      COMMON     (detector.cpp:1962,IntelDiscreteCardDetector::doCheck) vendorID:8086 deviceID:9BC4 ret:-1
+INFO      : (15:16:54:454 |00000) 21792      COMMON     (updateDriver.cpp:399,UpdateDriver::getAllIntelGraphicsDeviceInfo) getAllIntelGraphicsDeviceInfo enter
+INFO      : (15:16:54:454 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:16:54:454 |00000) 21792      COMMON     (updateDriver.cpp:405,UpdateDriver::getAllIntelGraphicsDeviceInfo) getAllIntelGraphicsDeviceInfo vendor_id:8086 device_id:9BC4
+INFO      : (15:16:54:454 |00000) 21792      COMMON     (updateDriver.cpp:1518,UpdateDriver::getDeviceInfo) vendorID:32902 deviceID:39876
+INFO      : (15:16:54:454 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:16:54:454 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:10DE strDeviceID:1F95 curVendorID:4318 curDeviceID:8085
+INFO      : (15:16:54:454 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:8086 strDeviceID:9BC4 curVendorID:32902 curDeviceID:39876
+INFO      : (15:16:54:454 |00000) 21792      COMMON     (VEDetectorSettings.cpp:212,VEDetectorSettings::GetIntelDiscreteCardSwitch) check intel discrete switch : 1
+INFO      : (15:16:54:464 |00010) 15592      COMMON     (detector.cpp:1398,DetectorManager::onItemCheckFinished) type:10 success:1
+INFO      : (15:16:54:464 |00000) 15592      COMMON     (VEDetectorSettings.cpp:212,VEDetectorSettings::GetIntelDiscreteCardSwitch) check intel discrete switch : 1
+INFO      : (15:16:54:464 |00000) 15592      COMMON     (detector.cpp:1444,DetectorManager::CheckNext) cur_detector type:11
+INFO      : (15:16:54:464 |00000) 21792      COMMON     (detector.cpp:245,DetectorBase::checkInternal) type:11
+INFO      : (15:16:55:475 |01011) 21792      COMMON     (VEDetectorSettings.cpp:290,VEDetectorSettings::GetNvSettingDetectorSwitch) check nv setting detector switch : 1
+INFO      : (15:16:55:475 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+ERROR     : (15:16:56:353 |00878) 21792      COMMON     (nvapi_wrapper.cpp:28,nvapi::PrintError)  NVAPI error: NVAPI_SETTING_NOT_FOUND
+
+INFO      : (15:16:56:388 |00035) 21792      COMMON     (detector.cpp:2114,NvSettingDetector::doCheck) Nvidia.getDriverAndBranchVersion: 517.0
+INFO      : (15:16:56:388 |00000) 21792      COMMON     (VEDetectorSettings.cpp:302,VEDetectorSettings::GetShowNvSettingConfirmSwitch) show nv setting confirm switch : 1
+INFO      : (15:16:56:388 |00000) 21792      COMMON     (updateDriver.cpp:393,UpdateDriver::getAllGraphicsDeviceInfo) getAllGraphicsDeviceInfo enter
+INFO      : (15:16:56:388 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:16:56:388 |00000) 21792      COMMON     (updateDriver.cpp:1518,UpdateDriver::getDeviceInfo) vendorID:4318 deviceID:8085
+INFO      : (15:16:56:388 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:16:56:388 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:10DE strDeviceID:1F95 curVendorID:4318 curDeviceID:8085
+INFO      : (15:16:56:388 |00000) 21792      COMMON     (updateDriver.cpp:1518,UpdateDriver::getDeviceInfo) vendorID:32902 deviceID:39876
+INFO      : (15:16:56:388 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:16:56:388 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:10DE strDeviceID:1F95 curVendorID:4318 curDeviceID:8085
+INFO      : (15:16:56:388 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:8086 strDeviceID:9BC4 curVendorID:32902 curDeviceID:39876
+INFO      : (15:16:56:388 |00000) 21792      COMMON     (VEDetectorSettings.cpp:290,VEDetectorSettings::GetNvSettingDetectorSwitch) check nv setting detector switch : 1
+INFO      : (15:16:56:389 |00001) 15592      COMMON     (detector.cpp:1398,DetectorManager::onItemCheckFinished) type:11 success:1
+INFO      : (15:16:56:389 |00000) 15592      COMMON     (VEDetectorSettings.cpp:290,VEDetectorSettings::GetNvSettingDetectorSwitch) check nv setting detector switch : 1
+INFO      : (15:16:56:389 |00000) 15592      COMMON     (detector.cpp:1444,DetectorManager::CheckNext) cur_detector type:1
+INFO      : (15:16:56:389 |00000) 21792      COMMON     (detector.cpp:245,DetectorBase::checkInternal) type:1
+INFO      : (15:16:57:392 |01004) 15592      COMMON     (detector.cpp:1398,DetectorManager::onItemCheckFinished) type:1 success:0
+INFO      : (15:16:57:392 |00000) 15592      COMMON     (detector.cpp:1444,DetectorManager::CheckNext) cur_detector type:0
+INFO      : (15:16:57:392 |00000) 21792      COMMON     (detector.cpp:245,DetectorBase::checkInternal) type:0
+INFO      : (15:16:58:407 |01014) 21792      COMMON     (VEDetectorSettings.cpp:234,VEDetectorSettings::GetCheckUnknownDeviceSwitch) check unknown device switch : 1
+INFO      : (15:16:58:407 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:16:58:407 |00000) 21792      COMMON     (updateDriver.cpp:939,UpdateDriver::GetKnownCardVendorList) str_vendor_list 8086;1002;10DE;1ED5
+INFO      : (15:16:58:407 |00000) 21792      COMMON     (updateDriver.cpp:393,UpdateDriver::getAllGraphicsDeviceInfo) getAllGraphicsDeviceInfo enter
+INFO      : (15:16:58:407 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:16:58:407 |00000) 21792      COMMON     (VEDetectorSettings.cpp:234,VEDetectorSettings::GetCheckUnknownDeviceSwitch) check unknown device switch : 1
+INFO      : (15:16:58:407 |00000) 15592      COMMON     (detector.cpp:1398,DetectorManager::onItemCheckFinished) type:0 success:1
+INFO      : (15:16:58:407 |00000) 15592      COMMON     (VEDetectorSettings.cpp:234,VEDetectorSettings::GetCheckUnknownDeviceSwitch) check unknown device switch : 1
+INFO      : (15:16:58:407 |00000) 15592      COMMON     (detector.cpp:1444,DetectorManager::CheckNext) cur_detector type:2
+INFO      : (15:16:58:407 |00000) 21792      COMMON     (detector.cpp:245,DetectorBase::checkInternal) type:2
+INFO      : (15:16:59:412 |01005) 21792      COMMON     (VEDetectorSettings.cpp:241,VEDetectorSettings::GetCheckUpdateDriverSwitch) check update driver switch : 1
+INFO      : (15:16:59:412 |00000) 21792      COMMON     (VEDetectorSettings.cpp:144,VEDetectorSettings::GetWin7NeedPackList) gpu_bug_list_config_url : KB4532945;KB4474419
+INFO      : (15:16:59:412 |00000) 21792      COMMON     (VEDetectorSettings.cpp:150,VEDetectorSettings::GetWin7NeedCheckVersion) os_version : 6.1.7600;6.1.7601
+INFO      : (15:16:59:412 |00000) 21792      COMMON     (win7PackCheck.cpp:82,Win7PackCheck::IsWin7CheckVersion_) os_version : 10.0.22631
+INFO      : (15:16:59:412 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:16:59:412 |00000) 21792      COMMON     (updateDriver.cpp:1054,UpdateDriver::needUpdateGraphicsCardDriver) vendorID: vendorID: needLimitDriverDate:1
+INFO      : (15:16:59:412 |00000) 21792      COMMON     (updateDriver.cpp:1074,UpdateDriver::needUpdateGraphicsCardDriver) current driver vendorID: deviceID: 0-0-0
+INFO      : (15:16:59:412 |00000) 21792      COMMON     (generate_notebook_win.h:191,em::IsNotebookByPower) power.BatteryFlag : 1
+ERROR     : (15:16:59:412 |00000) 21792      COMMON     (updateDriver.cpp:1573,UpdateDriver::getDeviceInfo) strVendorID toint fail
+ERROR     : (15:16:59:412 |00000) 21792      COMMON     (updateDriver.cpp:2040,UpdateDriver::GetWhiteListDriverConfig) getDeviceInfo error
+INFO      : (15:16:59:412 |00000) 21792      COMMON     (updateDriver.cpp:1096,UpdateDriver::needUpdateGraphicsCardDriver) index:1 isPrimary:0 curDriverIndex:1 vecDrivers:1 vendorID:10DE deviceID:1F95 vendorID: deviceID:
+INFO      : (15:16:59:412 |00000) 21792      COMMON     (updateDriver.cpp:1096,UpdateDriver::needUpdateGraphicsCardDriver) index:2 isPrimary:1 curDriverIndex:1 vecDrivers:1 vendorID:8086 deviceID:9BC4 vendorID: deviceID:
+INFO      : (15:16:59:412 |00000) 21792      COMMON     (updateDriver.cpp:1115,UpdateDriver::needUpdateGraphicsCardDriver) needQueryConfigList:1
+INFO      : (15:16:59:412 |00000) 21792      COMMON     (generate_notebook_win.h:191,em::IsNotebookByPower) power.BatteryFlag : 1
+ERROR     : (15:16:59:412 |00000) 21792      COMMON     (updateDriver.cpp:1573,UpdateDriver::getDeviceInfo) strVendorID toint fail
+ERROR     : (15:16:59:412 |00000) 21792      COMMON     (updateDriver.cpp:1892,UpdateDriver::GetGeneralListDriverConfig) getDeviceInfo error
+INFO      : (15:16:59:412 |00000) 21792      COMMON     (updateDriver.cpp:393,UpdateDriver::getAllGraphicsDeviceInfo) getAllGraphicsDeviceInfo enter
+INFO      : (15:16:59:412 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:16:59:412 |00000) 21792      COMMON     (updateDriver.cpp:1518,UpdateDriver::getDeviceInfo) vendorID:4318 deviceID:8085
+INFO      : (15:16:59:412 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:16:59:412 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:10DE strDeviceID:1F95 curVendorID:4318 curDeviceID:8085
+INFO      : (15:16:59:412 |00000) 21792      COMMON     (updateDriver.cpp:1518,UpdateDriver::getDeviceInfo) vendorID:32902 deviceID:39876
+INFO      : (15:16:59:412 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:16:59:412 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:10DE strDeviceID:1F95 curVendorID:4318 curDeviceID:8085
+INFO      : (15:16:59:412 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:8086 strDeviceID:9BC4 curVendorID:32902 curDeviceID:39876
+INFO      : (15:16:59:412 |00000) 21792      COMMON     (VEDetectorSettings.cpp:241,VEDetectorSettings::GetCheckUpdateDriverSwitch) check update driver switch : 1
+INFO      : (15:16:59:412 |00000) 15592      COMMON     (detector.cpp:1398,DetectorManager::onItemCheckFinished) type:2 success:1
+INFO      : (15:16:59:412 |00000) 15592      COMMON     (VEDetectorSettings.cpp:241,VEDetectorSettings::GetCheckUpdateDriverSwitch) check update driver switch : 1
+INFO      : (15:16:59:412 |00000) 15592      COMMON     (detector.cpp:1460,DetectorManager::CheckNext) cur_detector type:3
+INFO      : (15:16:59:412 |00000) 21792      COMMON     (detector.cpp:245,DetectorBase::checkInternal) type:3
+INFO      : (15:17:00:414 |01002) 21792      COMMON     (VEDetectorSettings.cpp:248,VEDetectorSettings::GetCheckVeDeviceSwitch) check ve hw device switch : 1
+INFO      : (15:17:00:414 |00000) 21792      COMMON     (detector.cpp:804,GraphicsDriverDetector::doCheck) dll path:C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/ttvideoeditor.dll
+INFO      : (15:17:00:420 |00006) 21792      COMMON     (updateDriver.cpp:393,UpdateDriver::getAllGraphicsDeviceInfo) getAllGraphicsDeviceInfo enter
+INFO      : (15:17:00:420 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:17:00:420 |00000) 21792      COMMON     (updateDriver.cpp:1518,UpdateDriver::getDeviceInfo) vendorID:4318 deviceID:8085
+INFO      : (15:17:00:420 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:17:00:420 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:10DE strDeviceID:1F95 curVendorID:4318 curDeviceID:8085
+INFO      : (15:17:00:420 |00000) 21792      COMMON     (updateDriver.cpp:1518,UpdateDriver::getDeviceInfo) vendorID:32902 deviceID:39876
+INFO      : (15:17:00:420 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:17:00:420 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:10DE strDeviceID:1F95 curVendorID:4318 curDeviceID:8085
+INFO      : (15:17:00:420 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:8086 strDeviceID:9BC4 curVendorID:32902 curDeviceID:39876
+INFO      : (15:17:00:420 |00000) 21792      COMMON     (VEDetectorSettings.cpp:248,VEDetectorSettings::GetCheckVeDeviceSwitch) check ve hw device switch : 1
+INFO      : (15:17:00:421 |00001) 15592      COMMON     (detector.cpp:1398,DetectorManager::onItemCheckFinished) type:3 success:1
+INFO      : (15:17:00:421 |00000) 15592      COMMON     (detector.cpp:1460,DetectorManager::CheckNext) cur_detector type:5
+INFO      : (15:17:00:421 |00000) 21792      COMMON     (detector.cpp:245,DetectorBase::checkInternal) type:5
+INFO      : (15:17:01:421 |01001) 21792      COMMON     (VEDetectorSettings.cpp:255,VEDetectorSettings::GetCheckVeDeviceExSwitch) check ve hw ex device switch : 0
+INFO      : (15:17:01:434 |00013) 21792      COMMON     (updateDriver.cpp:393,UpdateDriver::getAllGraphicsDeviceInfo) getAllGraphicsDeviceInfo enter
+INFO      : (15:17:01:434 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:17:01:434 |00000) 21792      COMMON     (updateDriver.cpp:1518,UpdateDriver::getDeviceInfo) vendorID:4318 deviceID:8085
+INFO      : (15:17:01:434 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:17:01:434 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:10DE strDeviceID:1F95 curVendorID:4318 curDeviceID:8085
+INFO      : (15:17:01:434 |00000) 21792      COMMON     (updateDriver.cpp:1518,UpdateDriver::getDeviceInfo) vendorID:32902 deviceID:39876
+INFO      : (15:17:01:434 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:17:01:434 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:10DE strDeviceID:1F95 curVendorID:4318 curDeviceID:8085
+INFO      : (15:17:01:434 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:8086 strDeviceID:9BC4 curVendorID:32902 curDeviceID:39876
+INFO      : (15:17:01:434 |00000) 21792      COMMON     (VEDetectorSettings.cpp:255,VEDetectorSettings::GetCheckVeDeviceExSwitch) check ve hw ex device switch : 0
+INFO      : (15:17:01:434 |00000) 15592      COMMON     (detector.cpp:1398,DetectorManager::onItemCheckFinished) type:5 success:1
+INFO      : (15:17:01:434 |00000) 15592      COMMON     (detector.cpp:1460,DetectorManager::CheckNext) cur_detector type:4
+INFO      : (15:17:01:434 |00000) 21792      COMMON     (detector.cpp:245,DetectorBase::checkInternal) type:4
+INFO      : (15:17:02:447 |01012) 21792      COMMON     (VEDetectorSettings.cpp:262,VEDetectorSettings::GetCheckQt6RenderEnvSwitch) check qt render env switch : 1
+INFO      : (15:17:02:651 |00204) 21792      COMMON     (detector.cpp:644,Qt6RenderEnvDetector::handle_render_result) disble_qt_hw_switch:0
+INFO      : (15:17:02:654 |00003) 21792      COMMON     (updateDriver.cpp:393,UpdateDriver::getAllGraphicsDeviceInfo) getAllGraphicsDeviceInfo enter
+INFO      : (15:17:02:654 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:17:02:654 |00000) 21792      COMMON     (updateDriver.cpp:1518,UpdateDriver::getDeviceInfo) vendorID:4318 deviceID:8085
+INFO      : (15:17:02:654 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:17:02:654 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:10DE strDeviceID:1F95 curVendorID:4318 curDeviceID:8085
+INFO      : (15:17:02:654 |00000) 21792      COMMON     (updateDriver.cpp:1518,UpdateDriver::getDeviceInfo) vendorID:32902 deviceID:39876
+INFO      : (15:17:02:654 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:17:02:654 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:10DE strDeviceID:1F95 curVendorID:4318 curDeviceID:8085
+INFO      : (15:17:02:654 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:8086 strDeviceID:9BC4 curVendorID:32902 curDeviceID:39876
+INFO      : (15:17:02:654 |00000) 21792      COMMON     (VEDetectorSettings.cpp:262,VEDetectorSettings::GetCheckQt6RenderEnvSwitch) check qt render env switch : 1
+INFO      : (15:17:02:654 |00000) 15592      COMMON     (detector.cpp:1398,DetectorManager::onItemCheckFinished) type:4 success:1
+INFO      : (15:17:02:654 |00000) 15592      COMMON     (detector.cpp:1460,DetectorManager::CheckNext) cur_detector type:6
+INFO      : (15:17:02:654 |00000) 21792      COMMON     (detector.cpp:245,DetectorBase::checkInternal) type:6
+INFO      : (15:17:03:666 |01012) 21792      COMMON     (VEDetectorSettings.cpp:269,VEDetectorSettings::GetCheckGpuBugListSwitch) check gpu bug list switch : 1
+INFO      : (15:17:03:666 |00000) 21792      COMMON     (detector.cpp:957,GpuBugListDetector::doCheck) GpuBugListDetector doCheck enter
+INFO      : (15:17:03:666 |00000) 21792      COMMON     (gpuBugListMgr.cpp:32,GpuBugListMgr::IsConfigFileDownloadFinish_) config_download_state_:2
+INFO      : (15:17:03:666 |00000) 21792      COMMON     (gpuBugListCheck.cpp:288,GpuBugListCheck::init) init enter
+INFO      : (15:17:03:666 |00000) 21792      COMMON     (gpuBugListCheck.cpp:149,GpuBugListCheck::setConfigFilePath) doCheck enter file_path:C:/Users/Client/AppData/Local/CapCut/User Data/Download/gpu_driver_bug_list.json
+INFO      : (15:17:03:666 |00000) 21792      COMMON     (gpuBugListCheck.cpp:159,GpuBugListCheck::doCheck) doCheck enter
+INFO      : (15:17:03:666 |00000) 21792      COMMON     (gpuBugListCheck.cpp:107,`anonymous-namespace'::getRootObjectFromFile) getRootObjectFromFile file path:C:/Users/Client/AppData/Local/CapCut/User Data/Download/gpu_driver_bug_list.json
+INFO      : (15:17:03:666 |00000) 21792      COMMON     (gpuBugListCheck.cpp:305,GpuBugListCheck::getFeature) hitFeature enter
+INFO      : (15:17:03:666 |00000) 21792      COMMON     (gpuBugListCheck.cpp:305,GpuBugListCheck::getFeature) hitFeature enter
+INFO      : (15:17:03:666 |00000) 21792      COMMON     (gpuBugListCheck.cpp:305,GpuBugListCheck::getFeature) hitFeature enter
+INFO      : (15:17:03:666 |00000) 21792      COMMON     (gpuBugListCheck.cpp:305,GpuBugListCheck::getFeature) hitFeature enter
+INFO      : (15:17:03:666 |00000) 21792      COMMON     (gpuBugListCheck.cpp:305,GpuBugListCheck::getFeature) hitFeature enter
+INFO      : (15:17:03:666 |00000) 21792      COMMON     (gpuBugListCheck.cpp:305,GpuBugListCheck::getFeature) hitFeature enter
+INFO      : (15:17:03:666 |00000) 21792      COMMON     (gpuBugListCheck.cpp:305,GpuBugListCheck::getFeature) hitFeature enter
+INFO      : (15:17:03:666 |00000) 21792      COMMON     (gpuBugListCheck.cpp:305,GpuBugListCheck::getFeature) hitFeature enter
+INFO      : (15:17:03:666 |00000) 21792      COMMON     (gpuBugListCheck.cpp:305,GpuBugListCheck::getFeature) hitFeature enter
+INFO      : (15:17:03:666 |00000) 21792      COMMON     (gpuBugListCheck.cpp:305,GpuBugListCheck::getFeature) hitFeature enter
+INFO      : (15:17:03:666 |00000) 21792      COMMON     (gpuBugListCheck.cpp:305,GpuBugListCheck::getFeature) hitFeature enter
+INFO      : (15:17:03:666 |00000) 21792      COMMON     (gpuBugListCheck.cpp:305,GpuBugListCheck::getFeature) hitFeature enter
+INFO      : (15:17:03:666 |00000) 21792      COMMON     (gpuBugListCheck.cpp:305,GpuBugListCheck::getFeature) hitFeature enter
+INFO      : (15:17:03:666 |00000) 21792      COMMON     (gpuBugListCheck.cpp:305,GpuBugListCheck::getFeature) hitFeature enter
+INFO      : (15:17:03:666 |00000) 21792      COMMON     (gpuBugListCheck.cpp:305,GpuBugListCheck::getFeature) hitFeature enter
+INFO      : (15:17:03:666 |00000) 21792      COMMON     (gpuBugListCheck.cpp:305,GpuBugListCheck::getFeature) hitFeature enter
+INFO      : (15:17:03:666 |00000) 21792      COMMON     (gpuBugListCheck.cpp:305,GpuBugListCheck::getFeature) hitFeature enter
+INFO      : (15:17:03:667 |00001) 21792      COMMON     (updateDriver.cpp:393,UpdateDriver::getAllGraphicsDeviceInfo) getAllGraphicsDeviceInfo enter
+INFO      : (15:17:03:667 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:17:03:667 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:667 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:1
+ERROR     : (15:17:03:667 |00000) 21792      COMMON     (gpuBugListCheck.cpp:339,GpuBugListCheck::hitFeature) KITEM_ENABLE is 0
+INFO      : (15:17:03:667 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:667 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:4
+ERROR     : (15:17:03:667 |00000) 21792      COMMON     (gpuBugListCheck.cpp:339,GpuBugListCheck::hitFeature) KITEM_ENABLE is 0
+INFO      : (15:17:03:667 |00000) 21792      COMMON     (gpuBugListCheck.cpp:226,GpuBugListCheck::doCheck) feature:disable_d3d11_video_render feature_switch:close is_hit:0
+INFO      : (15:17:03:667 |00000) 21792      COMMON     (gpuBugListCheck.cpp:653,GpuBugListCheck::addFeatureResult) 10DE 1F95 1512628592 
+INFO      : (15:17:03:667 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:667 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:2
+ERROR     : (15:17:03:667 |00000) 21792      COMMON     (gpuBugListCheck.cpp:369,GpuBugListCheck::hitFeature) hitVendor is false
+INFO      : (15:17:03:667 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:667 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:5
+ERROR     : (15:17:03:667 |00000) 21792      COMMON     (gpuBugListCheck.cpp:376,GpuBugListCheck::hitFeature) hitDevice is false
+INFO      : (15:17:03:667 |00000) 21792      COMMON     (gpuBugListCheck.cpp:226,GpuBugListCheck::doCheck) feature:disable_d3d11_video_decoder feature_switch:open is_hit:0
+INFO      : (15:17:03:667 |00000) 21792      COMMON     (gpuBugListCheck.cpp:653,GpuBugListCheck::addFeatureResult) 10DE 1F95 1512629840 
+INFO      : (15:17:03:667 |00000) 21792      COMMON     (gpuBugListCache.cpp:49,GpuBugListCache::AddFeature) is_simulate:0 10de_1f95 disable_d3d11_video_decoder 0 
+INFO      : (15:17:03:667 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:667 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:3
+ERROR     : (15:17:03:667 |00000) 21792      COMMON     (gpuBugListCheck.cpp:369,GpuBugListCheck::hitFeature) hitVendor is false
+INFO      : (15:17:03:667 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:667 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:6
+ERROR     : (15:17:03:667 |00000) 21792      COMMON     (gpuBugListCheck.cpp:339,GpuBugListCheck::hitFeature) KITEM_ENABLE is 0
+INFO      : (15:17:03:667 |00000) 21792      COMMON     (gpuBugListCheck.cpp:226,GpuBugListCheck::doCheck) feature:disable_hw_video_render feature_switch:open is_hit:0
+INFO      : (15:17:03:667 |00000) 21792      COMMON     (gpuBugListCheck.cpp:685,GpuBugListCheck::onUnHitFeature_DisableHwVideoRender) onUnHitFeature_DisableHwVideoRender enter
+INFO      : (15:17:03:670 |00003) 21792      COMMON     (gpuBugListCheck.cpp:653,GpuBugListCheck::addFeatureResult) 10DE 1F95 1512628976 
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCache.cpp:49,GpuBugListCache::AddFeature) is_simulate:0 10de_1f95 disable_hw_video_render 0 
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:7
+ERROR     : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:369,GpuBugListCheck::hitFeature) hitVendor is false
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:8
+ERROR     : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:376,GpuBugListCheck::hitFeature) hitDevice is false
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:226,GpuBugListCheck::doCheck) feature:disable_hw_qt_render feature_switch:open is_hit:0
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:706,GpuBugListCheck::onUnHitFeature_DisableHwQtRender) onUnHitFeature_DisableHwQtRender enter
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:653,GpuBugListCheck::addFeatureResult) 10DE 1F95 1512628976 
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCache.cpp:49,GpuBugListCache::AddFeature) is_simulate:0 10de_1f95 disable_hw_qt_render 0 
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:9
+ERROR     : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:369,GpuBugListCheck::hitFeature) hitVendor is false
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:226,GpuBugListCheck::doCheck) feature:disable_hw_video_decode feature_switch:open is_hit:0
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:653,GpuBugListCheck::addFeatureResult) 10DE 1F95 1512628976 
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCache.cpp:49,GpuBugListCache::AddFeature) is_simulate:0 10de_1f95 disable_hw_video_decode 0 
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:10
+ERROR     : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:369,GpuBugListCheck::hitFeature) hitVendor is false
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:11
+ERROR     : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:369,GpuBugListCheck::hitFeature) hitVendor is false
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:12
+ERROR     : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:376,GpuBugListCheck::hitFeature) hitDevice is false
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:13
+ERROR     : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:369,GpuBugListCheck::hitFeature) hitVendor is false
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:16
+ERROR     : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:376,GpuBugListCheck::hitFeature) hitDevice is false
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:226,GpuBugListCheck::doCheck) feature:disable_accelerated_hevc_decode feature_switch:open is_hit:0
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:653,GpuBugListCheck::addFeatureResult) 10DE 1F95 1512628976 
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCache.cpp:49,GpuBugListCache::AddFeature) is_simulate:0 10de_1f95 disable_accelerated_hevc_decode 0 
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:14
+ERROR     : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:369,GpuBugListCheck::hitFeature) hitVendor is false
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:226,GpuBugListCheck::doCheck) feature:disable_accelerated_hevc_encode feature_switch:open is_hit:0
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:653,GpuBugListCheck::addFeatureResult) 10DE 1F95 1512628976 
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCache.cpp:49,GpuBugListCache::AddFeature) is_simulate:0 10de_1f95 disable_accelerated_hevc_encode 0 
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:15
+ERROR     : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:369,GpuBugListCheck::hitFeature) hitVendor is false
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:226,GpuBugListCheck::doCheck) feature:disable_accelerated_h264_encode feature_switch:open is_hit:0
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:653,GpuBugListCheck::addFeatureResult) 10DE 1F95 1512628976 
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCache.cpp:49,GpuBugListCache::AddFeature) is_simulate:0 10de_1f95 disable_accelerated_h264_encode 0 
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:17
+ERROR     : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:369,GpuBugListCheck::hitFeature) hitVendor is false
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:226,GpuBugListCheck::doCheck) feature:disable_d3d11_compute_shader feature_switch:open is_hit:0
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:653,GpuBugListCheck::addFeatureResult) 10DE 1F95 1512628976 
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCache.cpp:49,GpuBugListCache::AddFeature) is_simulate:0 10de_1f95 disable_d3d11_compute_shader 0 
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:1
+ERROR     : (15:17:03:670 |00000) 21792      COMMON     (gpuBugListCheck.cpp:339,GpuBugListCheck::hitFeature) KITEM_ENABLE is 0
+INFO      : (15:17:03:671 |00001) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:671 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:4
+ERROR     : (15:17:03:671 |00000) 21792      COMMON     (gpuBugListCheck.cpp:339,GpuBugListCheck::hitFeature) KITEM_ENABLE is 0
+INFO      : (15:17:03:671 |00000) 21792      COMMON     (gpuBugListCheck.cpp:226,GpuBugListCheck::doCheck) feature:disable_d3d11_video_render feature_switch:close is_hit:0
+INFO      : (15:17:03:671 |00000) 21792      COMMON     (gpuBugListCheck.cpp:653,GpuBugListCheck::addFeatureResult) 8086 9BC4 1512628976 
+INFO      : (15:17:03:671 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:671 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:2
+ERROR     : (15:17:03:671 |00000) 21792      COMMON     (gpuBugListCheck.cpp:376,GpuBugListCheck::hitFeature) hitDevice is false
+INFO      : (15:17:03:671 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:671 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:5
+ERROR     : (15:17:03:671 |00000) 21792      COMMON     (gpuBugListCheck.cpp:369,GpuBugListCheck::hitFeature) hitVendor is false
+INFO      : (15:17:03:671 |00000) 21792      COMMON     (gpuBugListCheck.cpp:226,GpuBugListCheck::doCheck) feature:disable_d3d11_video_decoder feature_switch:open is_hit:0
+INFO      : (15:17:03:671 |00000) 21792      COMMON     (gpuBugListCheck.cpp:653,GpuBugListCheck::addFeatureResult) 8086 9BC4 1512628976 
+INFO      : (15:17:03:671 |00000) 21792      COMMON     (gpuBugListCache.cpp:49,GpuBugListCache::AddFeature) is_simulate:0 8086_9bc4 disable_d3d11_video_decoder 0 
+INFO      : (15:17:03:671 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:671 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:3
+ERROR     : (15:17:03:671 |00000) 21792      COMMON     (gpuBugListCheck.cpp:376,GpuBugListCheck::hitFeature) hitDevice is false
+INFO      : (15:17:03:671 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:671 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:6
+ERROR     : (15:17:03:671 |00000) 21792      COMMON     (gpuBugListCheck.cpp:339,GpuBugListCheck::hitFeature) KITEM_ENABLE is 0
+INFO      : (15:17:03:671 |00000) 21792      COMMON     (gpuBugListCheck.cpp:226,GpuBugListCheck::doCheck) feature:disable_hw_video_render feature_switch:open is_hit:0
+INFO      : (15:17:03:671 |00000) 21792      COMMON     (gpuBugListCheck.cpp:685,GpuBugListCheck::onUnHitFeature_DisableHwVideoRender) onUnHitFeature_DisableHwVideoRender enter
+INFO      : (15:17:03:679 |00008) 21792      COMMON     (gpuBugListCheck.cpp:653,GpuBugListCheck::addFeatureResult) 8086 9BC4 1512628976 
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCache.cpp:49,GpuBugListCache::AddFeature) is_simulate:0 8086_9bc4 disable_hw_video_render 0 
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:7
+ERROR     : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:376,GpuBugListCheck::hitFeature) hitDevice is false
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:8
+ERROR     : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:369,GpuBugListCheck::hitFeature) hitVendor is false
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:226,GpuBugListCheck::doCheck) feature:disable_hw_qt_render feature_switch:open is_hit:0
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:706,GpuBugListCheck::onUnHitFeature_DisableHwQtRender) onUnHitFeature_DisableHwQtRender enter
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:653,GpuBugListCheck::addFeatureResult) 8086 9BC4 1512628976 
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCache.cpp:49,GpuBugListCache::AddFeature) is_simulate:0 8086_9bc4 disable_hw_qt_render 0 
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:9
+ERROR     : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:369,GpuBugListCheck::hitFeature) hitVendor is false
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:226,GpuBugListCheck::doCheck) feature:disable_hw_video_decode feature_switch:open is_hit:0
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:653,GpuBugListCheck::addFeatureResult) 8086 9BC4 1512628976 
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCache.cpp:49,GpuBugListCache::AddFeature) is_simulate:0 8086_9bc4 disable_hw_video_decode 0 
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:10
+ERROR     : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:376,GpuBugListCheck::hitFeature) hitDevice is false
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:11
+ERROR     : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:376,GpuBugListCheck::hitFeature) hitDevice is false
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:12
+ERROR     : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:369,GpuBugListCheck::hitFeature) hitVendor is false
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:13
+ERROR     : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:369,GpuBugListCheck::hitFeature) hitVendor is false
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:16
+ERROR     : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:369,GpuBugListCheck::hitFeature) hitVendor is false
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:226,GpuBugListCheck::doCheck) feature:disable_accelerated_hevc_decode feature_switch:open is_hit:0
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:653,GpuBugListCheck::addFeatureResult) 8086 9BC4 1512628976 
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCache.cpp:49,GpuBugListCache::AddFeature) is_simulate:0 8086_9bc4 disable_accelerated_hevc_decode 0 
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:14
+ERROR     : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:369,GpuBugListCheck::hitFeature) hitVendor is false
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:226,GpuBugListCheck::doCheck) feature:disable_accelerated_hevc_encode feature_switch:open is_hit:0
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:653,GpuBugListCheck::addFeatureResult) 8086 9BC4 1512628976 
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCache.cpp:49,GpuBugListCache::AddFeature) is_simulate:0 8086_9bc4 disable_accelerated_hevc_encode 0 
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:15
+ERROR     : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:369,GpuBugListCheck::hitFeature) hitVendor is false
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:226,GpuBugListCheck::doCheck) feature:disable_accelerated_h264_encode feature_switch:open is_hit:0
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:653,GpuBugListCheck::addFeatureResult) 8086 9BC4 1512628976 
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCache.cpp:49,GpuBugListCache::AddFeature) is_simulate:0 8086_9bc4 disable_accelerated_h264_encode 0 
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:323,GpuBugListCheck::hitFeature) hitFeature enter
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:334,GpuBugListCheck::hitFeature) hitFeature item_id:17
+ERROR     : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:376,GpuBugListCheck::hitFeature) hitDevice is false
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:226,GpuBugListCheck::doCheck) feature:disable_d3d11_compute_shader feature_switch:open is_hit:0
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCheck.cpp:653,GpuBugListCheck::addFeatureResult) 8086 9BC4 1512628976 
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCache.cpp:49,GpuBugListCache::AddFeature) is_simulate:0 8086_9bc4 disable_d3d11_compute_shader 0 
+INFO      : (15:17:03:679 |00000) 21792      COMMON     (gpuBugListCache.cpp:126,GpuBugListCache::WriteCacheToFile) is_simulate
+INFO      : (15:17:03:680 |00001) 21792      COMMON     (updateDriver.cpp:393,UpdateDriver::getAllGraphicsDeviceInfo) getAllGraphicsDeviceInfo enter
+INFO      : (15:17:03:680 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:17:03:680 |00000) 21792      COMMON     (updateDriver.cpp:1518,UpdateDriver::getDeviceInfo) vendorID:4318 deviceID:8085
+INFO      : (15:17:03:680 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:17:03:680 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:10DE strDeviceID:1F95 curVendorID:4318 curDeviceID:8085
+INFO      : (15:17:03:680 |00000) 21792      COMMON     (updateDriver.cpp:1518,UpdateDriver::getDeviceInfo) vendorID:32902 deviceID:39876
+INFO      : (15:17:03:680 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:17:03:680 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:10DE strDeviceID:1F95 curVendorID:4318 curDeviceID:8085
+INFO      : (15:17:03:680 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:8086 strDeviceID:9BC4 curVendorID:32902 curDeviceID:39876
+INFO      : (15:17:03:680 |00000) 21792      COMMON     (VEDetectorSettings.cpp:269,VEDetectorSettings::GetCheckGpuBugListSwitch) check gpu bug list switch : 1
+INFO      : (15:17:03:680 |00000) 15592      COMMON     (detector.cpp:1398,DetectorManager::onItemCheckFinished) type:6 success:1
+INFO      : (15:17:03:680 |00000) 15592      COMMON     (detector.cpp:1460,DetectorManager::CheckNext) cur_detector type:8
+INFO      : (15:17:03:680 |00000) 21792      COMMON     (detector.cpp:245,DetectorBase::checkInternal) type:8
+INFO      : (15:17:04:682 |01002) 21792      COMMON     (VEDetectorSettings.cpp:198,VEDetectorSettings::GetNvidiaGSyncCheckSwitch) check G-Sync switch : 1
+INFO      : (15:17:04:682 |00000) 21792      COMMON     (updateDriver.cpp:393,UpdateDriver::getAllGraphicsDeviceInfo) getAllGraphicsDeviceInfo enter
+INFO      : (15:17:04:682 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:17:04:682 |00000) 21792      COMMON     (process_helper.h:23,process_helper::check_ve_helper) check nvidiaGeting GYSNC_APPLICATIONMODE
+INFO      : (15:17:05:014 |00332) 21792      COMMON     (detector.cpp:1796,NvidiaGSyncDetector::doCheck) gsync_switch -160
+INFO      : (15:17:05:015 |00001) 21792      COMMON     (updateDriver.cpp:393,UpdateDriver::getAllGraphicsDeviceInfo) getAllGraphicsDeviceInfo enter
+INFO      : (15:17:05:015 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:17:05:015 |00000) 21792      COMMON     (updateDriver.cpp:1518,UpdateDriver::getDeviceInfo) vendorID:4318 deviceID:8085
+INFO      : (15:17:05:015 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:17:05:015 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:10DE strDeviceID:1F95 curVendorID:4318 curDeviceID:8085
+INFO      : (15:17:05:015 |00000) 21792      COMMON     (updateDriver.cpp:1518,UpdateDriver::getDeviceInfo) vendorID:32902 deviceID:39876
+INFO      : (15:17:05:015 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:17:05:015 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:10DE strDeviceID:1F95 curVendorID:4318 curDeviceID:8085
+INFO      : (15:17:05:015 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:8086 strDeviceID:9BC4 curVendorID:32902 curDeviceID:39876
+INFO      : (15:17:05:015 |00000) 21792      COMMON     (VEDetectorSettings.cpp:198,VEDetectorSettings::GetNvidiaGSyncCheckSwitch) check G-Sync switch : 1
+INFO      : (15:17:05:015 |00000) 15592      COMMON     (detector.cpp:1398,DetectorManager::onItemCheckFinished) type:8 success:1
+INFO      : (15:17:05:015 |00000) 15592      COMMON     (detector.cpp:1460,DetectorManager::CheckNext) cur_detector type:9
+INFO      : (15:17:05:015 |00000) 21792      COMMON     (detector.cpp:245,DetectorBase::checkInternal) type:9
+INFO      : (15:17:06:029 |01014) 21792      COMMON     (VEDetectorSettings.cpp:205,VEDetectorSettings::GetOpenglVersionCheckSwitch) check opengl version switch : 0
+INFO      : (15:17:06:032 |00003) 21792      COMMON     (updateDriver.cpp:393,UpdateDriver::getAllGraphicsDeviceInfo) getAllGraphicsDeviceInfo enter
+INFO      : (15:17:06:032 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:17:06:032 |00000) 21792      COMMON     (updateDriver.cpp:1518,UpdateDriver::getDeviceInfo) vendorID:4318 deviceID:8085
+INFO      : (15:17:06:032 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:17:06:032 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:10DE strDeviceID:1F95 curVendorID:4318 curDeviceID:8085
+INFO      : (15:17:06:032 |00000) 21792      COMMON     (updateDriver.cpp:1518,UpdateDriver::getDeviceInfo) vendorID:32902 deviceID:39876
+INFO      : (15:17:06:032 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:17:06:032 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:10DE strDeviceID:1F95 curVendorID:4318 curDeviceID:8085
+INFO      : (15:17:06:032 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:8086 strDeviceID:9BC4 curVendorID:32902 curDeviceID:39876
+INFO      : (15:17:06:032 |00000) 21792      COMMON     (VEDetectorSettings.cpp:205,VEDetectorSettings::GetOpenglVersionCheckSwitch) check opengl version switch : 0
+INFO      : (15:17:06:032 |00000) 15592      COMMON     (detector.cpp:1398,DetectorManager::onItemCheckFinished) type:9 success:1
+INFO      : (15:17:06:032 |00000) 15592      COMMON     (detector.cpp:1460,DetectorManager::CheckNext) cur_detector type:12
+INFO      : (15:17:06:032 |00000) 21792      COMMON     (detector.cpp:245,DetectorBase::checkInternal) type:12
+INFO      : (15:17:07:035 |01003) 21792      COMMON     (VEDetectorSettings.cpp:353,VEDetectorSettings::GetCheckCbrEncodeSwitch) check cbr encode switch : 1
+INFO      : (15:17:07:035 |00000) 21792      COMMON     (detector.cpp:2186,CheckCbrEncodeDetector::doCheck) ve_vendorID_int:4318 ve_ve_deviceID_int:8085
+INFO      : (15:17:07:035 |00000) 21792      COMMON     (detector.cpp:2190,CheckCbrEncodeDetector::doCheck) dll path:C:/Users/Client/AppData/Local/CapCut/Apps/4.3.0.1694/ttvideoeditor.dll
+ERROR     : (15:17:07:035 |00000) 21792      COMMON     (detector.cpp:2210,CheckCbrEncodeDetector::doCheck) err:-1
+INFO      : (15:17:07:035 |00000) 21792      COMMON     (updateDriver.cpp:1518,UpdateDriver::getDeviceInfo) vendorID:4318 deviceID:8085
+INFO      : (15:17:07:035 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:17:07:036 |00001) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:10DE strDeviceID:1F95 curVendorID:4318 curDeviceID:8085
+INFO      : (15:17:07:039 |00003) 21792      COMMON     (updateDriver.cpp:393,UpdateDriver::getAllGraphicsDeviceInfo) getAllGraphicsDeviceInfo enter
+INFO      : (15:17:07:039 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:17:07:039 |00000) 21792      COMMON     (updateDriver.cpp:1518,UpdateDriver::getDeviceInfo) vendorID:4318 deviceID:8085
+INFO      : (15:17:07:039 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:17:07:039 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:10DE strDeviceID:1F95 curVendorID:4318 curDeviceID:8085
+INFO      : (15:17:07:039 |00000) 21792      COMMON     (updateDriver.cpp:1518,UpdateDriver::getDeviceInfo) vendorID:32902 deviceID:39876
+INFO      : (15:17:07:039 |00000) 21792      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:17:07:039 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:10DE strDeviceID:1F95 curVendorID:4318 curDeviceID:8085
+INFO      : (15:17:07:039 |00000) 21792      COMMON     (updateDriver.cpp:1540,UpdateDriver::getDeviceInfo) strVendorID:8086 strDeviceID:9BC4 curVendorID:32902 curDeviceID:39876
+INFO      : (15:17:07:039 |00000) 21792      COMMON     (VEDetectorSettings.cpp:353,VEDetectorSettings::GetCheckCbrEncodeSwitch) check cbr encode switch : 1
+INFO      : (15:17:07:040 |00001) 15592      COMMON     (detector.cpp:1398,DetectorManager::onItemCheckFinished) type:12 success:1
+INFO      : (15:17:07:040 |00000) 15592      COMMON     (detector.cpp:1463,DetectorManager::CheckNext) finish
+INFO      : (15:17:07:040 |00000) 15592      COMMON     (VEDetectorSettings.cpp:212,VEDetectorSettings::GetIntelDiscreteCardSwitch) check intel discrete switch : 1
+INFO      : (15:17:07:040 |00000) 15592      COMMON     (VEDetectorSettings.cpp:290,VEDetectorSettings::GetNvSettingDetectorSwitch) check nv setting detector switch : 1
+INFO      : (15:17:07:040 |00000) 15592      COMMON     (VEDetectorSettings.cpp:234,VEDetectorSettings::GetCheckUnknownDeviceSwitch) check unknown device switch : 1
+INFO      : (15:17:07:040 |00000) 15592      COMMON     (VEDetectorSettings.cpp:241,VEDetectorSettings::GetCheckUpdateDriverSwitch) check update driver switch : 1
+INFO      : (15:17:07:040 |00000) 15592      COMMON     (VEDetectorSettings.cpp:248,VEDetectorSettings::GetCheckVeDeviceSwitch) check ve hw device switch : 1
+INFO      : (15:17:07:040 |00000) 15592      COMMON     (VEDetectorSettings.cpp:262,VEDetectorSettings::GetCheckQt6RenderEnvSwitch) check qt render env switch : 1
+INFO      : (15:17:07:040 |00000) 15592      COMMON     (VEDetectorSettings.cpp:212,VEDetectorSettings::GetIntelDiscreteCardSwitch) check intel discrete switch : 1
+INFO      : (15:17:07:040 |00000) 15592      COMMON     (VEDetectorSettings.cpp:290,VEDetectorSettings::GetNvSettingDetectorSwitch) check nv setting detector switch : 1
+INFO      : (15:17:07:040 |00000) 15592      COMMON     (updateDriver.cpp:393,UpdateDriver::getAllGraphicsDeviceInfo) getAllGraphicsDeviceInfo enter
+INFO      : (15:17:07:040 |00000) 15592      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:17:07:040 |00000) 15592      COMMON     (VEDetectorSettings.cpp:227,VEDetectorSettings::GetLinkCableSwitch) check link cable switch : 1
+INFO      : (15:17:07:040 |00000) 15592      COMMON     (generate_notebook_win.h:191,em::IsNotebookByPower) power.BatteryFlag : 1
+INFO      : (15:17:07:040 |00000) 15592      COMMON     (VEDetectorSettings.cpp:234,VEDetectorSettings::GetCheckUnknownDeviceSwitch) check unknown device switch : 1
+INFO      : (15:17:07:040 |00000) 15592      COMMON     (VEDetectorSettings.cpp:241,VEDetectorSettings::GetCheckUpdateDriverSwitch) check update driver switch : 1
+INFO      : (15:17:07:040 |00000) 15592      COMMON     (VEDetectorSettings.cpp:248,VEDetectorSettings::GetCheckVeDeviceSwitch) check ve hw device switch : 1
+INFO      : (15:17:07:040 |00000) 15592      COMMON     (VEDetectorSettings.cpp:255,VEDetectorSettings::GetCheckVeDeviceExSwitch) check ve hw ex device switch : 0
+INFO      : (15:17:07:040 |00000) 15592      COMMON     (VEDetectorSettings.cpp:262,VEDetectorSettings::GetCheckQt6RenderEnvSwitch) check qt render env switch : 1
+INFO      : (15:17:07:041 |00001) 15592      COMMON     (VEDetectorSettings.cpp:269,VEDetectorSettings::GetCheckGpuBugListSwitch) check gpu bug list switch : 1
+INFO      : (15:17:07:041 |00000) 15592      COMMON     (VEDetectorSettings.cpp:198,VEDetectorSettings::GetNvidiaGSyncCheckSwitch) check G-Sync switch : 1
+INFO      : (15:17:07:041 |00000) 15592      COMMON     (VEDetectorSettings.cpp:205,VEDetectorSettings::GetOpenglVersionCheckSwitch) check opengl version switch : 0
+INFO      : (15:17:07:041 |00000) 15592      COMMON     (VEDetectorSettings.cpp:353,VEDetectorSettings::GetCheckCbrEncodeSwitch) check cbr encode switch : 1
+INFO      : (15:17:07:041 |00000) 15592      COMMON     (detectorclientwidget.cpp:329,VEDetectorClientWidget::onDetectorManagerCheckFinished) checkFinish detect_task_type:1 sequence_check_result:1 independent_check_result:1
+INFO      : (15:17:07:045 |00004) 15592      COMMON     (detectorcore.cpp:203,VEDetectorCore::reportPageExposure) enter page_name:success
+INFO      : (15:17:07:045 |00000) 15592      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter
+INFO      : (15:31:02:636 |99999) 15592      COMMON     (VEDetectorSettings.cpp:283,VEDetectorSettings::GetEnvDetectorSwitch) check env detector switch : 1
+INFO      : (15:31:02:646 |00010) 15592      COMMON     (detectorcore.cpp:211,VEDetectorCore::reportBtnClick) enter page_name:success btn_name:close_event 
+INFO      : (15:31:02:646 |00000) 15592      COMMON     (updateDriver.cpp:1226,UpdateDriver::generateGraphcisCardInfo) enter

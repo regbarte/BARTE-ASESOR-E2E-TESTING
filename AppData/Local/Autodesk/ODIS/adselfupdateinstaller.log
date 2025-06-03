@@ -1,0 +1,23 @@
+[info]::[2025-Mar-14 12:23:06] (10208) Logger initialized.
+[info]::[2025-Mar-14 12:23:06] (10208) Version : 2.13.0.10
+[info]::[2025-Mar-14 12:23:06] (10208) [ Autodesk::AccessSDKAPI::AccessSDKImpl::GetDisplayStateImpl ]  Checking if access core is running 
+[info]::[2025-Mar-14 12:23:06] (10208) [ Autodesk::AccessSDKAPI::AccessSDKImpl::GetDisplayStateImpl ]  Connecting to access core via IPC 
+[info]::[2025-Mar-14 12:23:06] (10208) Desktop agent is not running, continue selfupdate
+[info]::[2025-Mar-14 12:23:06] (10208) Max retry number is = 5
+[warning]::[2025-Mar-14 12:23:06] (10208) [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Users\Client\AppData\Local\Temp\odis_download_dest\0857-315d-694b-df3e\Installer.exe ] Subject:[ Autodesk, Inc ] Success 
+[info]::[2025-Mar-14 12:23:06] (10208) ODIS is already in extracted locationC:\Users\Client\AppData\Local\Temp\odis_download_dest\0857-315d-694b-df3e\Setup\AdskInstallerUpdateCheck.exe. Ignoring copy to temp location
+[warning]::[2025-Mar-14 12:23:06] (10208) [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Users\Client\AppData\Local\Temp\odis_download_dest\0857-315d-694b-df3e\Setup\AdskInstallerUpdateCheck.exe ] Subject:[ Autodesk, Inc ] Success 
+[info]::[2025-Mar-14 12:23:06] (10208) Logger ends.
+[info]::[2025-Mar-14 12:23:06] (18424) Logger initialized.
+[info]::[2025-Mar-14 12:23:06] (18424) Version : 2.13.0.10
+[info]::[2025-Mar-14 12:23:06] (18424) [ Autodesk::AccessSDKAPI::AccessSDKImpl::GetDisplayStateImpl ]  Checking if access core is running 
+[info]::[2025-Mar-14 12:23:06] (18424) [ Autodesk::AccessSDKAPI::AccessSDKImpl::GetDisplayStateImpl ]  Connecting to access core via IPC 
+[info]::[2025-Mar-14 12:23:06] (18424) Desktop agent is not running, continue selfupdate
+[info]::[2025-Mar-14 12:23:06] (18424) Max retry number is = 5
+[warning]::[2025-Mar-14 12:23:06] (18424) [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Users\Client\AppData\Local\Temp\odis_download_dest\0857-315d-694b-df3e\Installer.exe ] Subject:[ Autodesk, Inc ] Success 
+[warning]::[2025-Mar-14 12:23:06] (18424) [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Users\Client\AppData\Local\Temp\odis_download_dest\0857-315d-694b-df3e\Installer.exe ] Subject:[ Autodesk, Inc ] Success 
+[info]::[2025-Mar-14 12:24:24] (18424) Initializing AnalyticsHandler
+[warning]::[2025-Mar-14 12:24:24] (18424) [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Users\Client\AppData\Local\Temp\odis_download_dest\0857-315d-694b-df3e\Setup\adp_wrapper.dll ] Subject:[ Autodesk, Inc ] Success 
+[info]::[2025-Mar-14 12:24:25] (18424) initialization status:DDA_STATUS_SUCCESS
+[info]::[2025-Mar-14 12:24:25] (18424) Uninitializing ADP
+[info]::[2025-Mar-14 12:24:25] (18424) Logger ends.

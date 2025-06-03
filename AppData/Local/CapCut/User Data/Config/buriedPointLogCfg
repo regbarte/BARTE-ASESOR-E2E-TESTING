@@ -1,0 +1,4 @@
+[General]
+allowMultipleOpen=false
+openLog=false
+needFeedbackMessageCache=false

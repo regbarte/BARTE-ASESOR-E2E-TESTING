@@ -1,0 +1,88 @@
+[info]::[2025-Mar-14 11:40:18] (27612) Download Manager Execution - Begin.
+[info]::[2025-Mar-14 11:40:18] (27612) DLM Version [2.6.0.1]
+[info]::[2025-Mar-14 11:40:18] (27612) Caller's productname: SELF_UPDATE productversion: 2.6.0.2
+[info]::[2025-Mar-14 11:40:18] (27612) checksum for C:\Users\Client\AppData\Local\Temp\odis_download_dest\F73AFCD4-4375-3A0E-B812-74BA007887FC\pkg.odis.tar does not exist. Continue downloading.
+[info]::[2025-Mar-14 11:40:18] (27612) Performing URL download, url: https://dds.autodesk.com/NetSWDLD/ODIS/prd/1.0/ODIS/F73AFCD4-4375-3A0E-B812-74BA007887FC/pkg.odis.tar fullpath:C:\Users\Client\AppData\Local\Temp\odis_download_dest\F73AFCD4-4375-3A0E-B812-74BA007887FC\pkg.odis.tar maxTime: 0
+[info]::[2025-Mar-14 11:40:21] (28732) Downloading 1 of 34
+[info]::[2025-Mar-14 11:40:21] (2036) Downloading 2 of 34
+[info]::[2025-Mar-14 11:40:21] (28732) Downloading 3 of 34
+[info]::[2025-Mar-14 11:40:22] (28732) Downloading 4 of 34
+[info]::[2025-Mar-14 11:40:23] (2036) Downloading 5 of 34
+[info]::[2025-Mar-14 11:40:23] (28732) Downloading 6 of 34
+[info]::[2025-Mar-14 11:40:24] (2036) Downloading 7 of 34
+[info]::[2025-Mar-14 11:40:24] (28732) Downloading 8 of 34
+[info]::[2025-Mar-14 11:40:25] (2036) Downloading 9 of 34
+[info]::[2025-Mar-14 11:40:25] (2036) Downloading 10 of 34
+[info]::[2025-Mar-14 11:40:26] (28732) Downloading 11 of 34
+[info]::[2025-Mar-14 11:40:26] (2036) Downloading 12 of 34
+[info]::[2025-Mar-14 11:40:27] (28732) Downloading 13 of 34
+[info]::[2025-Mar-14 11:40:27] (2036) Downloading 14 of 34
+[info]::[2025-Mar-14 11:40:28] (28732) Downloading 15 of 34
+[info]::[2025-Mar-14 11:40:28] (2036) Downloading 16 of 34
+[info]::[2025-Mar-14 11:40:29] (28732) Downloading 17 of 34
+[info]::[2025-Mar-14 11:40:29] (28732) Downloading 18 of 34
+[info]::[2025-Mar-14 11:40:30] (2036) Downloading 19 of 34
+[info]::[2025-Mar-14 11:40:30] (28732) Downloading 20 of 34
+[info]::[2025-Mar-14 11:40:31] (2036) Downloading 21 of 34
+[info]::[2025-Mar-14 11:40:31] (2036) Downloading 22 of 34
+[info]::[2025-Mar-14 11:40:31] (28732) Downloading 23 of 34
+[info]::[2025-Mar-14 11:40:32] (2036) Downloading 24 of 34
+[info]::[2025-Mar-14 11:40:32] (28732) Downloading 25 of 34
+[info]::[2025-Mar-14 11:40:33] (2036) Downloading 26 of 34
+[info]::[2025-Mar-14 11:40:33] (2036) Downloading 27 of 34
+[info]::[2025-Mar-14 11:40:34] (28732) Downloading 28 of 34
+[info]::[2025-Mar-14 11:40:34] (2036) Downloading 29 of 34
+[info]::[2025-Mar-14 11:40:35] (28732) Downloading 30 of 34
+[info]::[2025-Mar-14 11:40:35] (28732) Downloading 31 of 34
+[info]::[2025-Mar-14 11:40:35] (2036) Downloading 32 of 34
+[info]::[2025-Mar-14 11:40:36] (28732) Downloading 33 of 34
+[info]::[2025-Mar-14 11:40:36] (28732) Downloading 34 of 34
+[info]::[2025-Mar-14 11:40:36] (27612) Translating error code 0 to 0
+[info]::[2025-Mar-14 11:40:36] (27612) Download Manager Execution - End.
+[info]::[2025-Mar-14 12:23:22] (9328) Download Manager Execution - Begin.
+[info]::[2025-Mar-14 12:23:22] (9328) DLM Version [2.13.0.11]
+[info]::[2025-Mar-14 12:23:22] (9328) Caller's productname: DDA-Core productversion: 2.13.0.9
+[info]::[2025-Mar-14 12:23:22] (9328) Creating client IPC channel with name: dda_dlm
+[info]::[2025-Mar-14 12:23:26] (10772) current network speed is : 0
+[info]::[2025-Mar-14 12:23:29] (10772) current network speed is : 22
+[info]::[2025-Mar-14 12:23:32] (10772) current network speed is : 23
+[info]::[2025-Mar-14 12:23:33] (10772) Current CPU utilization = 28
+[info]::[2025-Mar-14 12:23:35] (10772) current network speed is : 104
+[info]::[2025-Mar-14 12:23:38] (10772) current network speed is : 23
+[info]::[2025-Mar-14 12:23:41] (29564) network speed vector : [ 0,22,23,104,23, ]
+[info]::[2025-Mar-14 12:23:41] (29564) network statistics, mean speed : 34 : median speed : 23 : absoluteArea : 73 : datapoints : 5
+[info]::[2025-Mar-14 12:23:41] (29564) current download worker count : 1 active download worker count : 0
+[info]::[2025-Mar-14 12:23:41] (29564) baseline [0,0,0,0,]
+[info]::[2025-Mar-14 12:23:41] (10772) current network speed is : 150
+[info]::[2025-Mar-14 12:23:43] (10772) Current CPU utilization = 24
+[info]::[2025-Mar-14 12:23:44] (10772) current network speed is : 105
+[info]::[2025-Mar-14 12:23:47] (10772) current network speed is : 23
+[info]::[2025-Mar-14 12:23:50] (10772) current network speed is : 23
+[info]::[2025-Mar-14 12:23:53] (10772) current network speed is : 82
+[info]::[2025-Mar-14 12:23:53] (10772) Current CPU utilization = 30
+[info]::[2025-Mar-14 12:23:56] (10772) current network speed is : 45
+[info]::[2025-Mar-14 12:23:59] (29564) network speed vector : [ 150,105,23,23,82,45, ]
+[info]::[2025-Mar-14 12:23:59] (29564) network statistics, mean speed : 71 : median speed : 82 : absoluteArea : 73 : datapoints : 6
+[info]::[2025-Mar-14 12:23:59] (29564) current download worker count : 1 active download worker count : 0
+[info]::[2025-Mar-14 12:23:59] (29564) baseline [0,0,0,0,]
+[info]::[2025-Mar-14 12:23:59] (10772) current network speed is : 151
+[info]::[2025-Mar-14 12:24:02] (10772) current network speed is : 82
+[info]::[2025-Mar-14 12:24:03] (10772) Current CPU utilization = 38
+[info]::[2025-Mar-14 12:24:05] (10772) current network speed is : 45
+[info]::[2025-Mar-14 12:24:08] (10772) current network speed is : 23
+[info]::[2025-Mar-14 12:24:11] (10772) current network speed is : 23
+[info]::[2025-Mar-14 12:24:13] (10772) Current CPU utilization = 41
+[info]::[2025-Mar-14 12:24:14] (10772) current network speed is : 104
+[info]::[2025-Mar-14 12:24:17] (29564) network speed vector : [ 151,82,45,23,23,104, ]
+[info]::[2025-Mar-14 12:24:17] (29564) network statistics, mean speed : 71 : median speed : 45 : absoluteArea : 163 : datapoints : 6
+[info]::[2025-Mar-14 12:24:17] (29564) current download worker count : 1 active download worker count : 0
+[info]::[2025-Mar-14 12:24:17] (29564) baseline [0,0,0,0,]
+[info]::[2025-Mar-14 12:24:17] (10772) current network speed is : 152
+[info]::[2025-Mar-14 12:24:20] (10772) current network speed is : 23
+[info]::[2025-Mar-14 12:24:23] (10772) current network speed is : 81
+[info]::[2025-Mar-14 12:24:23] (10772) Current CPU utilization = 38
+[info]::[2025-Mar-14 12:24:24] (9328) Finish waiting for connection...
+[info]::[2025-Mar-14 12:24:24] (9328) StopAllTransactions request received
+[info]::[2025-Mar-14 12:24:24] (9328) Download manager exit...
+[info]::[2025-Mar-14 12:24:24] (9328) Translating error code 0 to 0
+[info]::[2025-Mar-14 12:24:24] (9328) Download Manager Execution - End.

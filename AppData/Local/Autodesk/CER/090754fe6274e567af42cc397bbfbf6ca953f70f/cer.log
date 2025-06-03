@@ -1,0 +1,51 @@
+[03/14/25 12:23:22] info     ================= cer started =================
+[03/14/25 12:23:22] info     C:\Users\Client\AppData\Local\Temp\odis_download_dest\0857-315d-694b-df3e\Setup\CER\cer.dll, 7.1.3+20241212.7ee2cdee.843
+[03/14/25 12:23:22] info     Setting key SP/SDK_VERSION, value 7.1.3+20241212.7ee2cdee.843 (maxCount 1)
+[03/14/25 12:23:22] info     Setting key SP/PRODUCT_NAME_HASH, value 090754fe6274e567af42cc397bbfbf6ca953f70f (maxCount 1)
+[03/14/25 12:23:22] info     Setting key SP/RUNTIME_ARCH, value 1 (maxCount 1)
+[03/14/25 12:23:22] info     Set senddmp exe path to C:\Users\Client\AppData\Local\Temp\odis_download_dest\0857-315d-694b-df3e\Setup\CER\CER\senddmp.exe
+[03/14/25 12:23:22] info     The cer_service exe C:\Users\Client\AppData\Local\Temp\odis_download_dest\0857-315d-694b-df3e\Setup\CER\CER\service\cer_service.exe is in sandbox folder C:\Users\Client\AppData\Local\Temp\odis_download_dest\0857-315d-694b-df3e\Setup\CER\CER\
+[03/14/25 12:23:22] info     Write sandbox senddmp location "C:\Users\Client\AppData\Local\Temp\odis_download_dest\0857-315d-694b-df3e\Setup\CER\CER\senddmp.exe" to C:\Users\Client\AppData\Local\Autodesk\CER\cache\sandbox_senddmp.location
+[03/14/25 12:23:22] info     Set upi exe path to C:\Users\Client\AppData\Local\Temp\odis_download_dest\0857-315d-694b-df3e\Setup\CER\CER\upi.exe
+[03/14/25 12:23:22] info     launching C:\Users\Client\AppData\Local\Temp\odis_download_dest\0857-315d-694b-df3e\Setup\CER\CER\upi.exe --cmd=get-device-id C:\Users\Client\AppData\Local\Temp\upi_deviceid2
+[03/14/25 12:23:22] info     Set deviceID2 to 12FD969ED5AC7469ADCE2CEF7C4DFD0DC078FF030E715BE8699FC4F9F75639F5&52E26F29A3C514864E1F8D72555562BD60A009AEEF6C2B322615E4941B5D48C5&FA7AE25060C16AE24DF62EAC1D6C68FA8EE3053F6E057D088AEE2D7B84D7245A
+[03/14/25 12:23:22] info     Setting key SP/DEVICEID2, value 12FD969ED5AC7469ADCE2CEF7C4DFD0DC078FF030E715BE8699FC4F9F75639F5&52E26F29A3C514864E1F8D72555562BD60A009AEEF6C2B322615E4941B5D48C5&FA7AE25060C16AE24DF62EAC1D6C68FA8EE3053F6E057D088AEE2D7B84D7245A (maxCount 1)
+[03/14/25 12:23:22] info     Setting key SP/UUID, value 090754fe6274e567af42cc397bbfbf6ca953f70f12FD969ED5AC7469ADCE2CEF7C4DFD0DC078FF030E715BE8699FC4F9F75639F5&52E26F29A3C514864E1F8D72555562BD60A009AEEF6C2B322615E4941B5D48C5&FA7AE25060C16AE24DF62EAC1D6C68FA8EE3053F6E057D088AEE2D7B84D7245A (maxCount 1)
+[03/14/25 12:23:22] info     Setting key SP/THEME_TYPE, value Dark (maxCount 1)
+[03/14/25 12:23:22] info     launching C:\Users\Client\AppData\Local\Temp\odis_download_dest\0857-315d-694b-df3e\Setup\CER\CER\upi.exe C:\Users\Client\AppData\Local\Temp\odis_download_dest\0857-315d-694b-df3e\Setup\CER\upiconfig.xml C:\Users\Client\AppData\Local\Temp\upi_info.xml
+[03/14/25 12:23:22] info     Setting key SP/UPI_PRODUCT, value AUTODESKINSTALLSERVICE (maxCount 1)
+[03/14/25 12:23:22] info     Setting key SP/UPI_RELEASE, value 1.0 (maxCount 1)
+[03/14/25 12:23:22] info     Setting key SP/UPI_MASTER, value AUTODESKINSTALLSERVICE_X64 (maxCount 1)
+[03/14/25 12:23:22] info     Setting key SP/UPI_BUILD, value 2.13.0.557 (maxCount 1)
+[03/14/25 12:23:22] info     Setting key SP/UPI_FULL_XML, value <?xml version="1.0"?><upipackage><upivalue version="2.13.0.557" type="product" requestingapp="true"><level name="productline" id="AUTODESKINSTALLSERVICE"><level name="release" id="1.0"><level name="master" id="AUTODESKINSTALLSERVICE_X64"><level name="build" id="2.13.0.557"/></level></level></level></upivalue>
+<upivalue version="1.0" type="product"><level name="productline" id="PLC0000013"><level name="release" id="2022"><level name="master" id="{0197CA72-138B-4A7E-9E95-E0440AFAEE5F}"><level name="build" id="2.3.7.0"/></level></level></level></upivalue>
+<upivalue version="1.0" type="product"><level name="productline" id=""><level name="release" id=""><level name="master" id=""><level name="build" id=""/></level></level></level></upivalue>
+</upipackage> (maxCount 1)
+[03/14/25 12:23:22] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[03/14/25 12:23:32] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[03/14/25 12:23:42] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[03/14/25 12:23:52] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[03/14/25 12:24:02] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[03/14/25 12:24:12] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[03/14/25 12:24:22] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
